@@ -1,0 +1,4310 @@
+{
+  "schema_version": "2.0",
+  "sources": [
+    {
+      "source_id": "BAUWARNA_1898_NAGA",
+      "source_title": "Bauwarna, Padmasusastra, 1898 — Naga",
+      "url": "https://www.sastra.org/bahasa-dan-budaya/adat-dan-tradisi/589-bauwarna-padmasusastra-1898-205-jilid-12-na",
+      "locator": "Jilid 1, kaca 207, 210–213",
+      "verification_status": "SOURCE_VERIFIED",
+      "note": "Verified against digital transcription; original scan not independently collated."
+    },
+    {
+      "source_id": "SARINE_BASA_JAWA_NAGA",
+      "source_title": "Sarine Basa Jawa — Naga taun/Jatingarang",
+      "url": "https://sdwijosusastro.wordpress.com/araning-uwit/sarine-basa-jawa/12-gamelan-kewan/",
+      "locator": "Entri Naga: naga taun, naga jatingarang, naga dina",
+      "verification_status": "STRONG_PARALLEL",
+      "note": "Dipakai mung kanggo varian Naga Taun III/Jatingarang sing ora pepak ing transkripsi Bauwarna."
+    },
+    {
+      "source_id": "BETALJEMUR_222_KEDUT",
+      "source_title": "Kitab Primbon Betaljemur Adammakna — No. 222 Ngalamat Kedut",
+      "url": "https://jv.wikisource.org/wiki/Kaca:Kitab_Primbon_Betaljemur_Adammakna.pdf/157",
+      "locator": "Kaca PDF 157–159 / kaca buku 156–158",
+      "verification_status": "SOURCE_VERIFIED",
+      "note": "Wikisumber: kaca 157–159 wis divalidasi."
+    },
+    {
+      "source_id": "BETALJEMUR_223_NGIMPI",
+      "source_title": "Kitab Primbon Betaljemur Adammakna — No. 223 Ngalamate Wong Ngimpi",
+      "url": "https://jv.wikisource.org/wiki/Kaca:Kitab_Primbon_Betaljemur_Adammakna.pdf/159",
+      "locator": "Kaca PDF 159–164 / kaca buku 158–163",
+      "verification_status": "SOURCE_VERIFIED",
+      "note": "Wikisumber: kaca-kaca transkripsi wis divalidasi; Aplikasi nggunakake ringkesan tema supaya ora ngowahi isi dadi klaim ilmiah."
+    },
+    {
+      "source_id": "BETALJEMUR_224_228_SASMITA",
+      "source_title": "Kitab Primbon Betaljemur Adammakna — No. 224–228",
+      "url": "https://jv.wikisource.org/wiki/Kaca:Kitab_Primbon_Betaljemur_Adammakna.pdf/164",
+      "locator": "Kaca PDF 164–166 / kaca buku 163–165",
+      "verification_status": "SOURCE_VERIFIED",
+      "note": "Ati kedher, trataban, lali, kuping muni, lan kuping panas; transkripsi Wikisumber divalidasi."
+    }
+  ],
+  "entry_schema": {
+    "required": [
+      "entry_id",
+      "label",
+      "meaning",
+      "source_id",
+      "verification_status"
+    ]
+  },
+  "naga": {
+    "status": "ACTIVE",
+    "source_id": "BAUWARNA_1898_NAGA",
+    "dina_i": [
+      {
+        "day": "Ahad",
+        "position": "kidul",
+        "facing": "lor",
+        "verification_status": "SOURCE_VERIFIED"
+      },
+      {
+        "day": "Senen",
+        "position": "kidul kulon",
+        "facing": "lor wetan",
+        "verification_status": "SOURCE_VERIFIED"
+      },
+      {
+        "day": "Selasa",
+        "position": "kulon",
+        "facing": "wetan",
+        "verification_status": "SOURCE_VERIFIED"
+      },
+      {
+        "day": "Rebo",
+        "position": "lor kulon",
+        "facing": "kidul wetan",
+        "verification_status": "SOURCE_VERIFIED"
+      },
+      {
+        "day": "Kemis",
+        "position": "lor wetan",
+        "facing": "kidul kulon",
+        "verification_status": "SOURCE_VERIFIED"
+      },
+      {
+        "day": "Jemuwah",
+        "position": "wetan",
+        "facing": "kulon",
+        "verification_status": "SOURCE_VERIFIED"
+      },
+      {
+        "day": "Setu",
+        "position": "kidul wetan",
+        "facing": "lor kulon",
+        "verification_status": "SOURCE_VERIFIED"
+      }
+    ],
+    "dina_ii": [
+      {
+        "day": "Jemuwah",
+        "facing": "wetan",
+        "verification_status": "SOURCE_VERIFIED"
+      },
+      {
+        "day": "Setu",
+        "facing": "lor",
+        "verification_status": "SOURCE_VERIFIED"
+      },
+      {
+        "day": "Ahad",
+        "facing": "lor",
+        "verification_status": "SOURCE_VERIFIED"
+      },
+      {
+        "day": "Senen",
+        "facing": "kulon",
+        "verification_status": "SOURCE_VERIFIED"
+      },
+      {
+        "day": "Selasa",
+        "facing": "kulon",
+        "verification_status": "SOURCE_VERIFIED"
+      },
+      {
+        "day": "Rebo",
+        "facing": "kidul",
+        "verification_status": "SOURCE_VERIFIED"
+      },
+      {
+        "day": "Kemis",
+        "facing": "kidul",
+        "verification_status": "SOURCE_VERIFIED"
+      }
+    ],
+    "dina_iii": {
+      "day_directions": {
+        "Ahad": "lor",
+        "Senen": "lor wetan",
+        "Selasa": "wetan",
+        "Rebo": "kidul wetan",
+        "Kemis": "kidul",
+        "Jemuwah": "kulon",
+        "Setu": "kidul kulon"
+      },
+      "pasaran_directions": {
+        "Kliwon": "kidul",
+        "Legi": "kulon",
+        "Pahing": "kidul kulon",
+        "Pon": "lor",
+        "Wage": "wetan"
+      },
+      "verification_status": "SOURCE_VERIFIED"
+    },
+    "taun_i": {
+      "month_positions": {
+        "Sura": "wetan",
+        "Sapar": "wetan",
+        "Mulud": "wetan",
+        "Bakdamulud": "lor",
+        "Jumadilawal": "lor",
+        "Jumadilakir": "lor",
+        "Rejeb": "kulon",
+        "Ruwah": "kulon",
+        "Pasa": "kulon",
+        "Sawal": "kidul",
+        "Dulkangidah": "kidul",
+        "Besar": "kidul"
+      },
+      "verification_status": "SOURCE_VERIFIED"
+    },
+    "taun_ii": {
+      "groups": [
+        {
+          "months": [
+            "Mulud",
+            "Bakdamulud",
+            "Jumadilawal"
+          ],
+          "head": "kulon",
+          "tail": "wetan",
+          "belly": "kidul",
+          "side": "lor",
+          "gaze": "wetan"
+        },
+        {
+          "months": [
+            "Jumadilakir",
+            "Rejeb",
+            "Ruwah"
+          ],
+          "head": "wetan",
+          "tail": "kulon",
+          "belly": "lor",
+          "side": "kidul",
+          "gaze": "kulon"
+        },
+        {
+          "months": [
+            "Pasa",
+            "Sawal",
+            "Dulkangidah"
+          ],
+          "head": "kidul",
+          "tail": "lor",
+          "belly": "kulon",
+          "side": "wetan",
+          "gaze": "lor"
+        },
+        {
+          "months": [
+            "Besar",
+            "Sura",
+            "Sapar"
+          ],
+          "head": "lor",
+          "tail": "kidul",
+          "belly": "wetan",
+          "side": "kulon",
+          "gaze": "kidul"
+        }
+      ],
+      "verification_status": "SOURCE_VERIFIED"
+    },
+    "taun_iii": {
+      "month_positions": {
+        "Besar": "lor",
+        "Sura": "lor",
+        "Sapar": "lor",
+        "Mulud": "wetan",
+        "Bakdamulud": "wetan",
+        "Jumadilawal": "wetan",
+        "Jumadilakir": "kidul",
+        "Rejeb": "kidul",
+        "Ruwah": "kidul",
+        "Pasa": "kulon",
+        "Sawal": "kulon",
+        "Dulkangidah": "kulon"
+      },
+      "source_id": "SARINE_BASA_JAWA_NAGA",
+      "verification_status": "STRONG_PARALLEL"
+    },
+    "jatingarang": {
+      "month_positions": {
+        "Sawal": "lor",
+        "Dulkangidah": "lor",
+        "Besar": "lor",
+        "Sura": "wetan",
+        "Sapar": "wetan",
+        "Mulud": "wetan",
+        "Bakdamulud": "kidul",
+        "Jumadilawal": "kidul",
+        "Jumadilakir": "kidul",
+        "Rejeb": "kulon",
+        "Ruwah": "kulon",
+        "Pasa": "kulon"
+      },
+      "source_id": "SARINE_BASA_JAWA_NAGA",
+      "verification_status": "STRONG_PARALLEL"
+    },
+    "sasi": {
+      "groups": [
+        {
+          "days": [
+            1,
+            11,
+            21
+          ],
+          "position": "langit",
+          "mount": "gelap"
+        },
+        {
+          "days": [
+            2,
+            12,
+            22
+          ],
+          "position": "bumi",
+          "mount": "naga"
+        },
+        {
+          "days": [
+            3,
+            13,
+            23
+          ],
+          "position": "kulon",
+          "mount": "sapi"
+        },
+        {
+          "days": [
+            4,
+            14,
+            24
+          ],
+          "position": "kidul kulon",
+          "mount": "wedhus"
+        },
+        {
+          "days": [
+            5,
+            15,
+            25
+          ],
+          "position": "kidul",
+          "mount": "macan"
+        },
+        {
+          "days": [
+            6,
+            16,
+            26
+          ],
+          "position": "kidul wetan",
+          "mount": "geni"
+        },
+        {
+          "days": [
+            7,
+            17,
+            27
+          ],
+          "position": "wetan",
+          "mount": "gajah"
+        },
+        {
+          "days": [
+            8,
+            18,
+            28
+          ],
+          "position": "lor wetan",
+          "mount": "mega"
+        },
+        {
+          "days": [
+            9,
+            19,
+            29
+          ],
+          "position": "lor",
+          "mount": "jaran"
+        },
+        {
+          "days": [
+            10,
+            20,
+            30
+          ],
+          "position": "lor kulon",
+          "mount": "blêgdaba"
+        }
+      ],
+      "verification_status": "SOURCE_VERIFIED"
+    }
+  },
+  "naga_dina": {
+    "status": "ACTIVE",
+    "variant": "Naga dina I",
+    "basis": "weekday_only",
+    "entries": [
+      {
+        "entry_id": "naga-0",
+        "label": "Naga Dina",
+        "day": "Ahad",
+        "position": "kidul",
+        "facing": "lor",
+        "source_id": "BAUWARNA_1898_NAGA",
+        "source_title": "Bauwarna, Padmasusastra, 1898 — Naga",
+        "verification_status": "SOURCE_VERIFIED",
+        "note": "Varian I"
+      },
+      {
+        "entry_id": "naga-1",
+        "label": "Naga Dina",
+        "day": "Senen",
+        "position": "kidul kulon",
+        "facing": "lor wetan",
+        "source_id": "BAUWARNA_1898_NAGA",
+        "source_title": "Bauwarna, Padmasusastra, 1898 — Naga",
+        "verification_status": "SOURCE_VERIFIED",
+        "note": "Varian I"
+      },
+      {
+        "entry_id": "naga-2",
+        "label": "Naga Dina",
+        "day": "Selasa",
+        "position": "kulon",
+        "facing": "wetan",
+        "source_id": "BAUWARNA_1898_NAGA",
+        "source_title": "Bauwarna, Padmasusastra, 1898 — Naga",
+        "verification_status": "SOURCE_VERIFIED",
+        "note": "Varian I"
+      },
+      {
+        "entry_id": "naga-3",
+        "label": "Naga Dina",
+        "day": "Rebo",
+        "position": "lor kulon",
+        "facing": "kidul wetan",
+        "source_id": "BAUWARNA_1898_NAGA",
+        "source_title": "Bauwarna, Padmasusastra, 1898 — Naga",
+        "verification_status": "SOURCE_VERIFIED",
+        "note": "Varian I"
+      },
+      {
+        "entry_id": "naga-4",
+        "label": "Naga Dina",
+        "day": "Kemis",
+        "position": "lor wetan",
+        "facing": "kidul kulon",
+        "source_id": "BAUWARNA_1898_NAGA",
+        "source_title": "Bauwarna, Padmasusastra, 1898 — Naga",
+        "verification_status": "SOURCE_VERIFIED",
+        "note": "Varian I"
+      },
+      {
+        "entry_id": "naga-5",
+        "label": "Naga Dina",
+        "day": "Jemuwah",
+        "position": "wetan",
+        "facing": "kulon",
+        "source_id": "BAUWARNA_1898_NAGA",
+        "source_title": "Bauwarna, Padmasusastra, 1898 — Naga",
+        "verification_status": "SOURCE_VERIFIED",
+        "note": "Varian I"
+      },
+      {
+        "entry_id": "naga-6",
+        "label": "Naga Dina",
+        "day": "Setu",
+        "position": "kidul wetan",
+        "facing": "lor kulon",
+        "source_id": "BAUWARNA_1898_NAGA",
+        "source_title": "Bauwarna, Padmasusastra, 1898 — Naga",
+        "verification_status": "SOURCE_VERIFIED",
+        "note": "Varian I"
+      }
+    ]
+  },
+  "mimpi": {
+    "status": "ACTIVE",
+    "source_id": "BETALJEMUR_223_NGIMPI",
+    "coverage": {
+      "entries": 215,
+      "groups": 19,
+      "source_pages": "159–164",
+      "verification_status": "SOURCE_VERIFIED"
+    },
+    "groups": [
+      {
+        "group": 1,
+        "title": "Ula",
+        "entries": 4
+      },
+      {
+        "group": 2,
+        "title": "Banyu",
+        "entries": 18
+      },
+      {
+        "group": 3,
+        "title": "Munggah / Gunung",
+        "entries": 11
+      },
+      {
+        "group": 4,
+        "title": "Mangan",
+        "entries": 9
+      },
+      {
+        "group": 5,
+        "title": "Ngombe",
+        "entries": 7
+      },
+      {
+        "group": 6,
+        "title": "Rumangsa / Kahanan Diri",
+        "entries": 14
+      },
+      {
+        "group": 7,
+        "title": "Sandhangan",
+        "entries": 7
+      },
+      {
+        "group": 8,
+        "title": "Weruh Alam, Kewan, Omah lan Tokoh",
+        "entries": 46
+      },
+      {
+        "group": 9,
+        "title": "Srengenge, Rembulan, Mega lan Lintang",
+        "entries": 6
+      },
+      {
+        "group": 10,
+        "title": "Kembang, Wewangian lan Slametan",
+        "entries": 5
+      },
+      {
+        "group": 11,
+        "title": "Lelungan",
+        "entries": 7
+      },
+      {
+        "group": 12,
+        "title": "Lemah, Kubur lan Pangupakara",
+        "entries": 7
+      },
+      {
+        "group": 13,
+        "title": "Tumindak Wong Marang Sing Ngimpi",
+        "entries": 12
+      },
+      {
+        "group": 14,
+        "title": "Awak / Badan",
+        "entries": 15
+      },
+      {
+        "group": 15,
+        "title": "Duwe, Kewan lan Iwak",
+        "entries": 4
+      },
+      {
+        "group": 16,
+        "title": "Ketemu / Nemu",
+        "entries": 5
+      },
+      {
+        "group": 17,
+        "title": "Tunggangan, Prau, Jaran lan Kareta",
+        "entries": 5
+      },
+      {
+        "group": 18,
+        "title": "Pati, Padudon lan Penganten",
+        "entries": 10
+      },
+      {
+        "group": 19,
+        "title": "Tumindak Warna-warni",
+        "entries": 23
+      }
+    ],
+    "entries": [
+      {
+        "group": 1,
+        "topic": "Disembur ula",
+        "meaning": "Miturut teks: digandhengake karo oleh jodho.",
+        "tags": "ula disembur ula",
+        "source_page": 159,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-001",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Ula"
+      },
+      {
+        "group": 1,
+        "topic": "Dicakot ula",
+        "meaning": "Miturut teks: ana wong sing tumindak ala marang sing ngimpi.",
+        "tags": "ula dicakot ula",
+        "source_page": 159,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-002",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Ula"
+      },
+      {
+        "group": 1,
+        "topic": "Oleh parugan ula mandi",
+        "meaning": "Miturut teks: digandhengake karo pasangan sing wani marang sing ngimpi.",
+        "tags": "ula oleh parugan ula mandi",
+        "source_page": 159,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-003",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Ula"
+      },
+      {
+        "group": 1,
+        "topic": "Weruh plungsungan ula utawa ula mati ing luweng",
+        "meaning": "Miturut teks: digandhengake karo dawa umur.",
+        "tags": "ula weruh plungsungan ula utawa ula mati ing luweng",
+        "source_page": 159,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-004",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Ula"
+      },
+      {
+        "group": 2,
+        "topic": "Raup",
+        "meaning": "Miturut teks: luwar saka kasusahan.",
+        "tags": "banyu raup",
+        "source_page": 159,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-005",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Banyu"
+      },
+      {
+        "group": 2,
+        "topic": "Adus ing sumur dhewe",
+        "meaning": "Miturut teks: pratandha arep lara kesambet.",
+        "tags": "banyu adus ing sumur dhewe",
+        "source_page": 159,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-006",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Banyu"
+      },
+      {
+        "group": 2,
+        "topic": "Adus ing kali banyune santer",
+        "meaning": "Miturut teks: lara enggal waras.",
+        "tags": "banyu adus ing kali banyune santer",
+        "source_page": 160,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-007",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Banyu"
+      },
+      {
+        "group": 2,
+        "topic": "Adus ing kali banyune asat",
+        "meaning": "Miturut teks: susah rejekine.",
+        "tags": "banyu adus ing kali banyune asat",
+        "source_page": 160,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-008",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Banyu"
+      },
+      {
+        "group": 2,
+        "topic": "Slulup ing banyu adhem banget",
+        "meaning": "Miturut teks: nandangi gawe kanggo panguwasa.",
+        "tags": "banyu slulup ing banyu adhem banget",
+        "source_page": 160,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-009",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Banyu"
+      },
+      {
+        "group": 2,
+        "topic": "Keli ing kali",
+        "meaning": "Miturut teks: kapitunan.",
+        "tags": "banyu keli ing kali",
+        "source_page": 160,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-010",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Banyu"
+      },
+      {
+        "group": 2,
+        "topic": "Keli mlebu segara",
+        "meaning": "Miturut teks: nemu seneng lan panggaweyan dadi.",
+        "tags": "banyu keli mlebu segara",
+        "source_page": 160,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-011",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Banyu"
+      },
+      {
+        "group": 2,
+        "topic": "Ana ing segara",
+        "meaning": "Miturut teks: oleh arta akeh.",
+        "tags": "banyu ana ing segara",
+        "source_page": 160,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-012",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Banyu"
+      },
+      {
+        "group": 2,
+        "topic": "Silem ing banyu buthek",
+        "meaning": "Miturut teks: rekasa utawa arep tapa.",
+        "tags": "banyu silem ing banyu buthek",
+        "source_page": 160,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-013",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Banyu"
+      },
+      {
+        "group": 2,
+        "topic": "Silem ing banyu bening",
+        "meaning": "Miturut teks: kapenak.",
+        "tags": "banyu silem ing banyu bening",
+        "source_page": 160,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-014",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Banyu"
+      },
+      {
+        "group": 2,
+        "topic": "Nyemplung telaga",
+        "meaning": "Miturut teks: oleh salah gedhe.",
+        "tags": "banyu nyemplung telaga",
+        "source_page": 160,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-015",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Banyu"
+      },
+      {
+        "group": 2,
+        "topic": "Klelep ing telaga",
+        "meaning": "Miturut teks: dibutuhake negara.",
+        "tags": "banyu klelep ing telaga",
+        "source_page": 160,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-016",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Banyu"
+      },
+      {
+        "group": 2,
+        "topic": "Lumaku ing ndhuwur banyu tanpa tumapak",
+        "meaning": "Miturut teks: oleh pangkat lan kamulyan.",
+        "tags": "banyu lumaku ing ndhuwur banyu tanpa tumapak",
+        "source_page": 160,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-017",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Banyu"
+      },
+      {
+        "group": 2,
+        "topic": "Kacemplung sumur utawa kali",
+        "meaning": "Miturut teks: kasusahan utawa kapaten.",
+        "tags": "banyu kacemplung sumur utawa kali",
+        "source_page": 160,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-018",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Banyu"
+      },
+      {
+        "group": 2,
+        "topic": "Nglangi ing kali utawa segara",
+        "meaning": "Miturut teks: katekan karepe.",
+        "tags": "banyu nglangi ing kali utawa segara",
+        "source_page": 160,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-019",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Banyu"
+      },
+      {
+        "group": 2,
+        "topic": "Klelep ing banyu bening",
+        "meaning": "Miturut teks: oleh bandha lan ngelmu.",
+        "tags": "banyu klelep ing banyu bening",
+        "source_page": 160,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-020",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Banyu"
+      },
+      {
+        "group": 2,
+        "topic": "Disirati banyu kali",
+        "meaning": "Miturut teks: kena prakara.",
+        "tags": "banyu disirati banyu kali",
+        "source_page": 160,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-021",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Banyu"
+      },
+      {
+        "group": 2,
+        "topic": "Pakarangan klebon banyu",
+        "meaning": "Miturut teks: karusakan utawa kapaten.",
+        "tags": "banyu pakarangan klebon banyu",
+        "source_page": 160,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-022",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Banyu"
+      },
+      {
+        "group": 3,
+        "topic": "Munggah gunung kanthi kepenak",
+        "meaning": "Miturut teks: munggah pangkat utawa oleh rejeki.",
+        "tags": "munggah gunung munggah gunung kanthi kepenak",
+        "source_page": 160,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-023",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Munggah / Gunung"
+      },
+      {
+        "group": 3,
+        "topic": "Munggah gunung kanthi rekasa",
+        "meaning": "Miturut teks: nemu kangelan.",
+        "tags": "munggah gunung munggah gunung kanthi rekasa",
+        "source_page": 160,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-024",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Munggah / Gunung"
+      },
+      {
+        "group": 3,
+        "topic": "Ana ing pucuk gunung",
+        "meaning": "Miturut teks: oleh kanugrahan.",
+        "tags": "munggah gunung ana ing pucuk gunung",
+        "source_page": 160,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-025",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Munggah / Gunung"
+      },
+      {
+        "group": 3,
+        "topic": "Munggah gunung banjur manggon omah ing kono",
+        "meaning": "Miturut teks: oleh rejeki lan kamulyan.",
+        "tags": "munggah gunung munggah gunung banjur manggon omah ing kono",
+        "source_page": 160,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-026",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Munggah / Gunung"
+      },
+      {
+        "group": 3,
+        "topic": "Munggah gunung ketemu sanak",
+        "meaning": "Miturut teks: oleh kabecikan.",
+        "tags": "munggah gunung munggah gunung ketemu sanak",
+        "source_page": 160,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-027",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Munggah / Gunung"
+      },
+      {
+        "group": 3,
+        "topic": "Munggah gunung ngundhuh woh-wohan",
+        "meaning": "Miturut teks: oleh arta.",
+        "tags": "munggah gunung munggah gunung ngundhuh woh-wohan",
+        "source_page": 160,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-028",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Munggah / Gunung"
+      },
+      {
+        "group": 3,
+        "topic": "Munggah saka jurang",
+        "meaning": "Miturut teks: oleh pangkat utawa kepenak.",
+        "tags": "munggah gunung munggah saka jurang",
+        "source_page": 160,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-029",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Munggah / Gunung"
+      },
+      {
+        "group": 3,
+        "topic": "Munggah meja dhewe",
+        "meaning": "Miturut teks: oleh pangkat.",
+        "tags": "munggah gunung munggah meja dhewe",
+        "source_page": 160,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-030",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Munggah / Gunung"
+      },
+      {
+        "group": 3,
+        "topic": "Munggah ing langit",
+        "meaning": "Miturut teks: oleh arta utawa pangkat.",
+        "tags": "munggah gunung munggah ing langit",
+        "source_page": 160,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-031",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Munggah / Gunung"
+      },
+      {
+        "group": 3,
+        "topic": "Munggah masjid",
+        "meaning": "Miturut teks: oleh kanugrahan.",
+        "tags": "munggah gunung munggah masjid",
+        "source_page": 160,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-032",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Munggah / Gunung"
+      },
+      {
+        "group": 3,
+        "topic": "Munggah loteng",
+        "meaning": "Miturut teks: oleh pangkat utawa kauntungan.",
+        "tags": "munggah gunung munggah loteng",
+        "source_page": 160,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-033",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Munggah / Gunung"
+      },
+      {
+        "group": 4,
+        "topic": "Mangan apem",
+        "meaning": "Miturut teks: oleh arta.",
+        "tags": "mangan mangan apem",
+        "source_page": 160,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-034",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Mangan"
+      },
+      {
+        "group": 4,
+        "topic": "Mangan sega janganan",
+        "meaning": "Miturut teks: arep lara.",
+        "tags": "mangan mangan sega janganan",
+        "source_page": 160,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-035",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Mangan"
+      },
+      {
+        "group": 4,
+        "topic": "Mangan sega punar",
+        "meaning": "Miturut teks: oleh barang.",
+        "tags": "mangan mangan sega punar",
+        "source_page": 160,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-036",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Mangan"
+      },
+      {
+        "group": 4,
+        "topic": "Mangan panganan legi karo jeruk",
+        "meaning": "Miturut teks: arep lara.",
+        "tags": "mangan mangan panganan legi karo jeruk",
+        "source_page": 160,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-037",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Mangan"
+      },
+      {
+        "group": 4,
+        "topic": "Mangan daging ilat",
+        "meaning": "Miturut teks: luwar susahe.",
+        "tags": "mangan mangan daging ilat",
+        "source_page": 160,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-038",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Mangan"
+      },
+      {
+        "group": 4,
+        "topic": "Mangan karo ngadeg",
+        "meaning": "Miturut teks: oleh arta akeh.",
+        "tags": "mangan mangan karo ngadeg",
+        "source_page": 160,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-039",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Mangan"
+      },
+      {
+        "group": 4,
+        "topic": "Mangan daging sapi, kebo, wedhus utawa pitik",
+        "meaning": "Miturut teks: oleh kabecikan.",
+        "tags": "mangan mangan daging sapi, kebo, wedhus utawa pitik",
+        "source_page": 160,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-040",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Mangan"
+      },
+      {
+        "group": 4,
+        "topic": "Mangan daging mentah",
+        "meaning": "Miturut teks: oleh arta akeh.",
+        "tags": "mangan mangan daging mentah",
+        "source_page": 160,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-041",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Mangan"
+      },
+      {
+        "group": 4,
+        "topic": "Mangan bebarengan ratu utawa wong agung",
+        "meaning": "Miturut teks: oleh pangkat gedhe.",
+        "tags": "mangan mangan bebarengan ratu utawa wong agung",
+        "source_page": 160,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-042",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Mangan"
+      },
+      {
+        "group": 5,
+        "topic": "Ngombe banyu bengawan",
+        "meaning": "Miturut teks: kadukan pimpinane.",
+        "tags": "ngombe ngombe banyu bengawan",
+        "source_page": 160,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-043",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Ngombe"
+      },
+      {
+        "group": 5,
+        "topic": "Ngombe banyu kuwali",
+        "meaning": "Miturut teks: oleh arta.",
+        "tags": "ngombe ngombe banyu kuwali",
+        "source_page": 160,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-044",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Ngombe"
+      },
+      {
+        "group": 5,
+        "topic": "Ngombe banyu bening",
+        "meaning": "Miturut teks: oleh ngelmu.",
+        "tags": "ngombe ngombe banyu bening",
+        "source_page": 160,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-045",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Ngombe"
+      },
+      {
+        "group": 5,
+        "topic": "Ngombe banyu buthek",
+        "meaning": "Miturut teks: oleh arta sing ora halal.",
+        "tags": "ngombe ngombe banyu buthek",
+        "source_page": 160,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-046",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Ngombe"
+      },
+      {
+        "group": 5,
+        "topic": "Ngombe banyu kenthel",
+        "meaning": "Miturut teks: oleh emas utawa salaka.",
+        "tags": "ngombe ngombe banyu kenthel",
+        "source_page": 160,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-047",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Ngombe"
+      },
+      {
+        "group": 5,
+        "topic": "Ngombe banyu kali rasane asin",
+        "meaning": "Miturut teks: oleh arta sing ora halal.",
+        "tags": "ngombe ngombe banyu kali rasane asin",
+        "source_page": 160,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-048",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Ngombe"
+      },
+      {
+        "group": 5,
+        "topic": "Ngombe pohan",
+        "meaning": "Miturut teks: oleh arta.",
+        "tags": "ngombe ngombe pohan",
+        "source_page": 160,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-049",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Ngombe"
+      },
+      {
+        "group": 6,
+        "topic": "Rumangsa menang",
+        "meaning": "Miturut teks: digandhengake karo anak lanang sing pangkate gedhe.",
+        "tags": "rumangsa rumangsa menang",
+        "source_page": 160,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-050",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Rumangsa / Kahanan Diri"
+      },
+      {
+        "group": 6,
+        "topic": "Rumangsa lara banget",
+        "meaning": "Miturut teks: nemu slamet lan mulya.",
+        "tags": "rumangsa rumangsa lara banget",
+        "source_page": 160,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-051",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Rumangsa / Kahanan Diri"
+      },
+      {
+        "group": 6,
+        "topic": "Rumangsa dadi gajah",
+        "meaning": "Miturut teks: untunge gedhe lan oleh ngelmu.",
+        "tags": "rumangsa rumangsa dadi gajah",
+        "source_page": 160,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-052",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Rumangsa / Kahanan Diri"
+      },
+      {
+        "group": 6,
+        "topic": "Rumangsa dadi manuk",
+        "meaning": "Miturut teks: untunge gedhe lan oleh kapinteran.",
+        "tags": "rumangsa rumangsa dadi manuk",
+        "source_page": 160,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-053",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Rumangsa / Kahanan Diri"
+      },
+      {
+        "group": 6,
+        "topic": "Rumangsa pincang",
+        "meaning": "Miturut teks: diluluti lan kinormatan wong.",
+        "tags": "rumangsa rumangsa pincang",
+        "source_page": 160,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-054",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Rumangsa / Kahanan Diri"
+      },
+      {
+        "group": 6,
+        "topic": "Rumangsa panas",
+        "meaning": "Miturut teks: oleh arta pepancen.",
+        "tags": "rumangsa rumangsa panas",
+        "source_page": 160,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-055",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Rumangsa / Kahanan Diri"
+      },
+      {
+        "group": 6,
+        "topic": "Rumangsa adhem",
+        "meaning": "Miturut teks: kelangan.",
+        "tags": "rumangsa rumangsa adhem",
+        "source_page": 160,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-056",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Rumangsa / Kahanan Diri"
+      },
+      {
+        "group": 6,
+        "topic": "Rumangsa ana ing segara",
+        "meaning": "Miturut teks: oleh arta.",
+        "tags": "rumangsa rumangsa ana ing segara",
+        "source_page": 160,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-057",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Rumangsa / Kahanan Diri"
+      },
+      {
+        "group": 6,
+        "topic": "Rumangsa seneng",
+        "meaning": "Miturut teks: susah utawa lara.",
+        "tags": "rumangsa rumangsa seneng",
+        "source_page": 160,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-058",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Rumangsa / Kahanan Diri"
+      },
+      {
+        "group": 6,
+        "topic": "Rumangsa awake dialingi mega",
+        "meaning": "Miturut teks: katutugan karepe.",
+        "tags": "rumangsa rumangsa awake dialingi mega",
+        "source_page": 160,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-059",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Rumangsa / Kahanan Diri"
+      },
+      {
+        "group": 6,
+        "topic": "Rumangsa digawa mega munggah",
+        "meaning": "Miturut teks: slamet.",
+        "tags": "rumangsa rumangsa digawa mega munggah",
+        "source_page": 160,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-060",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Rumangsa / Kahanan Diri"
+      },
+      {
+        "group": 6,
+        "topic": "Rumangsa awake dadi gedhe",
+        "meaning": "Miturut teks: slamet lan kasembadan karepe.",
+        "tags": "rumangsa rumangsa awake dadi gedhe",
+        "source_page": 160,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-061",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Rumangsa / Kahanan Diri"
+      },
+      {
+        "group": 6,
+        "topic": "Rumangsa mati",
+        "meaning": "Miturut teks: ilang rejekine.",
+        "tags": "rumangsa rumangsa mati",
+        "source_page": 160,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-062",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Rumangsa / Kahanan Diri"
+      },
+      {
+        "group": 6,
+        "topic": "Rumangsa arep mati",
+        "meaning": "Miturut teks: dawa umur lan karejeken.",
+        "tags": "rumangsa rumangsa arep mati",
+        "source_page": 160,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-063",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Rumangsa / Kahanan Diri"
+      },
+      {
+        "group": 7,
+        "topic": "Nganggo sandhangan prajurit",
+        "meaning": "Miturut teks: susah utawa kacilakan.",
+        "tags": "sandhangan nganggo sandhangan prajurit",
+        "source_page": 161,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-064",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Sandhangan"
+      },
+      {
+        "group": 7,
+        "topic": "Nganggo sandhangan wong miskin",
+        "meaning": "Miturut teks: karejeken lan seneng.",
+        "tags": "sandhangan nganggo sandhangan wong miskin",
+        "source_page": 161,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-065",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Sandhangan"
+      },
+      {
+        "group": 7,
+        "topic": "Nganggo sandhangan wong mati",
+        "meaning": "Miturut teks: oleh pangkat lan karejeken.",
+        "tags": "sandhangan nganggo sandhangan wong mati",
+        "source_page": 161,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-066",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Sandhangan"
+      },
+      {
+        "group": 7,
+        "topic": "Nganggo sandhangan wong luhur",
+        "meaning": "Miturut teks: oleh arta.",
+        "tags": "sandhangan nganggo sandhangan wong luhur",
+        "source_page": 161,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-067",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Sandhangan"
+      },
+      {
+        "group": 7,
+        "topic": "Nganggo sandhangan emas utawa inten",
+        "meaning": "Miturut teks: susah.",
+        "tags": "sandhangan nganggo sandhangan emas utawa inten",
+        "source_page": 161,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-068",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Sandhangan"
+      },
+      {
+        "group": 7,
+        "topic": "Cucul sandhangan",
+        "meaning": "Miturut teks: kelangan.",
+        "tags": "sandhangan cucul sandhangan",
+        "source_page": 161,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-069",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Sandhangan"
+      },
+      {
+        "group": 7,
+        "topic": "Sandhangane ana sing keri",
+        "meaning": "Miturut teks: kelangan.",
+        "tags": "sandhangan sandhangane ana sing keri",
+        "source_page": 161,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-070",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Sandhangan"
+      },
+      {
+        "group": 8,
+        "topic": "Weruh Allah",
+        "meaning": "Miturut teks: katekan karepe.",
+        "tags": "weruh alam kewan omah weruh allah",
+        "source_page": 161,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-071",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Weruh Alam, Kewan, Omah lan Tokoh"
+      },
+      {
+        "group": 8,
+        "topic": "Weruh Nabi Rasul",
+        "meaning": "Miturut teks: digandhengake karo swarga.",
+        "tags": "weruh alam kewan omah weruh nabi rasul",
+        "source_page": 161,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-072",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Weruh Alam, Kewan, Omah lan Tokoh"
+      },
+      {
+        "group": 8,
+        "topic": "Weruh swarga",
+        "meaning": "Miturut teks: katekan karepe.",
+        "tags": "weruh alam kewan omah weruh swarga",
+        "source_page": 161,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-073",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Weruh Alam, Kewan, Omah lan Tokoh"
+      },
+      {
+        "group": 8,
+        "topic": "Weruh neraka",
+        "meaning": "Miturut teks: digandhengake karo dosa gedhe.",
+        "tags": "weruh alam kewan omah weruh neraka",
+        "source_page": 161,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-074",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Weruh Alam, Kewan, Omah lan Tokoh"
+      },
+      {
+        "group": 8,
+        "topic": "Weruh arep kiyamat",
+        "meaning": "Miturut teks: oleh pangkat utawa karepe dadi.",
+        "tags": "weruh alam kewan omah weruh arep kiyamat",
+        "source_page": 161,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-075",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Weruh Alam, Kewan, Omah lan Tokoh"
+      },
+      {
+        "group": 8,
+        "topic": "Weruh ratu",
+        "meaning": "Miturut teks: munggah pangkat.",
+        "tags": "weruh alam kewan omah weruh ratu",
+        "source_page": 161,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-076",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Weruh Alam, Kewan, Omah lan Tokoh"
+      },
+      {
+        "group": 8,
+        "topic": "Maca Quran",
+        "meaning": "Miturut teks: oleh ngelmu.",
+        "tags": "weruh alam kewan omah maca quran",
+        "source_page": 161,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-077",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Weruh Alam, Kewan, Omah lan Tokoh"
+      },
+      {
+        "group": 8,
+        "topic": "Weruh lintang",
+        "meaning": "Miturut teks: oleh ngelmu.",
+        "tags": "weruh alam kewan omah weruh lintang",
+        "source_page": 161,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-078",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Weruh Alam, Kewan, Omah lan Tokoh"
+      },
+      {
+        "group": 8,
+        "topic": "Lintang tumurun lumebu omah",
+        "meaning": "Miturut teks: oleh arta lan kanugrahan.",
+        "tags": "weruh alam kewan omah lintang tumurun lumebu omah",
+        "source_page": 161,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-079",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Weruh Alam, Kewan, Omah lan Tokoh"
+      },
+      {
+        "group": 8,
+        "topic": "Weruh omah kauban mega",
+        "meaning": "Miturut teks: katekan karepe.",
+        "tags": "weruh alam kewan omah weruh omah kauban mega",
+        "source_page": 161,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-080",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Weruh Alam, Kewan, Omah lan Tokoh"
+      },
+      {
+        "group": 8,
+        "topic": "Weruh mega abang utawa ireng",
+        "meaning": "Miturut teks: susah.",
+        "tags": "weruh alam kewan omah weruh mega abang utawa ireng",
+        "source_page": 161,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-081",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Weruh Alam, Kewan, Omah lan Tokoh"
+      },
+      {
+        "group": 8,
+        "topic": "Weruh srengenge lumaku munggah",
+        "meaning": "Miturut teks: katekan karepe.",
+        "tags": "weruh alam kewan omah weruh srengenge lumaku munggah",
+        "source_page": 161,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-082",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Weruh Alam, Kewan, Omah lan Tokoh"
+      },
+      {
+        "group": 8,
+        "topic": "Weruh srengenge cedhak rembulan",
+        "meaning": "Miturut teks: oleh anak.",
+        "tags": "weruh alam kewan omah weruh srengenge cedhak rembulan",
+        "source_page": 161,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-083",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Weruh Alam, Kewan, Omah lan Tokoh"
+      },
+      {
+        "group": 8,
+        "topic": "Awake kasunaran srengenge utawa rembulan",
+        "meaning": "Miturut teks: arep sugih.",
+        "tags": "weruh alam kewan omah awake kasunaran srengenge utawa rembulan",
+        "source_page": 161,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-084",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Weruh Alam, Kewan, Omah lan Tokoh"
+      },
+      {
+        "group": 8,
+        "topic": "Weruh udan emas",
+        "meaning": "Miturut teks: kinasihan wong.",
+        "tags": "weruh alam kewan omah weruh udan emas",
+        "source_page": 161,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-085",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Weruh Alam, Kewan, Omah lan Tokoh"
+      },
+      {
+        "group": 8,
+        "topic": "Weruh udan angin",
+        "meaning": "Miturut teks: luwar susahe.",
+        "tags": "weruh alam kewan omah weruh udan angin",
+        "source_page": 161,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-086",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Weruh Alam, Kewan, Omah lan Tokoh"
+      },
+      {
+        "group": 8,
+        "topic": "Weruh langit pecah",
+        "meaning": "Miturut teks: digandhengake karo kapaten wong tuwa.",
+        "tags": "weruh alam kewan omah weruh langit pecah",
+        "source_page": 161,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-087",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Weruh Alam, Kewan, Omah lan Tokoh"
+      },
+      {
+        "group": 8,
+        "topic": "Weruh cahya",
+        "meaning": "Miturut teks: karepe dadi.",
+        "tags": "weruh alam kewan omah weruh cahya",
+        "source_page": 161,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-088",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Weruh Alam, Kewan, Omah lan Tokoh"
+      },
+      {
+        "group": 8,
+        "topic": "Weruh geni ing kadohan",
+        "meaning": "Miturut teks: dawa umur.",
+        "tags": "weruh alam kewan omah weruh geni ing kadohan",
+        "source_page": 161,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-089",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Weruh Alam, Kewan, Omah lan Tokoh"
+      },
+      {
+        "group": 8,
+        "topic": "Weruh geni ing omah",
+        "meaning": "Miturut teks: dipitnah.",
+        "tags": "weruh alam kewan omah weruh geni ing omah",
+        "source_page": 161,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-090",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Weruh Alam, Kewan, Omah lan Tokoh"
+      },
+      {
+        "group": 8,
+        "topic": "Weruh omah kobong entek",
+        "meaning": "Miturut teks: oleh rejeki akeh.",
+        "tags": "weruh alam kewan omah weruh omah kobong entek",
+        "source_page": 161,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-091",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Weruh Alam, Kewan, Omah lan Tokoh"
+      },
+      {
+        "group": 8,
+        "topic": "Weruh gunung geni",
+        "meaning": "Miturut teks: kinasihan gustine lan mulya.",
+        "tags": "weruh alam kewan omah weruh gunung geni",
+        "source_page": 161,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-092",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Weruh Alam, Kewan, Omah lan Tokoh"
+      },
+      {
+        "group": 8,
+        "topic": "Weruh omah rubuh",
+        "meaning": "Miturut teks: kasusahan.",
+        "tags": "weruh alam kewan omah weruh omah rubuh",
+        "source_page": 161,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-093",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Weruh Alam, Kewan, Omah lan Tokoh"
+      },
+      {
+        "group": 8,
+        "topic": "Weruh kebo",
+        "meaning": "Miturut teks: ana paekan wong nanging ora tumeka.",
+        "tags": "weruh alam kewan omah weruh kebo",
+        "source_page": 162,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-094",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Weruh Alam, Kewan, Omah lan Tokoh"
+      },
+      {
+        "group": 8,
+        "topic": "Nunggang kebo utawa sapi",
+        "meaning": "Miturut teks: oleh kagunan.",
+        "tags": "weruh alam kewan omah nunggang kebo utawa sapi",
+        "source_page": 162,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-095",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Weruh Alam, Kewan, Omah lan Tokoh"
+      },
+      {
+        "group": 8,
+        "topic": "Weruh sapi lumayu",
+        "meaning": "Miturut teks: oleh rejeki.",
+        "tags": "weruh alam kewan omah weruh sapi lumayu",
+        "source_page": 162,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-096",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Weruh Alam, Kewan, Omah lan Tokoh"
+      },
+      {
+        "group": 8,
+        "topic": "Weruh macan nyakot",
+        "meaning": "Miturut teks: oleh pagaweyan lan kanggep.",
+        "tags": "weruh alam kewan omah weruh macan nyakot",
+        "source_page": 162,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-097",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Weruh Alam, Kewan, Omah lan Tokoh"
+      },
+      {
+        "group": 8,
+        "topic": "Weruh macan mbebeda",
+        "meaning": "Miturut teks: ana prakara.",
+        "tags": "weruh alam kewan omah weruh macan mbebeda",
+        "source_page": 162,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-098",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Weruh Alam, Kewan, Omah lan Tokoh"
+      },
+      {
+        "group": 8,
+        "topic": "Nunggang gajah",
+        "meaning": "Miturut teks: kinasihan ratu lan karepe dituruti.",
+        "tags": "weruh alam kewan omah nunggang gajah",
+        "source_page": 162,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-099",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Weruh Alam, Kewan, Omah lan Tokoh"
+      },
+      {
+        "group": 8,
+        "topic": "Weruh bathang gajah",
+        "meaning": "Miturut teks: oleh arta akeh.",
+        "tags": "weruh alam kewan omah weruh bathang gajah",
+        "source_page": 162,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-100",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Weruh Alam, Kewan, Omah lan Tokoh"
+      },
+      {
+        "group": 8,
+        "topic": "Weruh ula gedhe",
+        "meaning": "Miturut teks: karepe dadi.",
+        "tags": "weruh alam kewan omah weruh ula gedhe",
+        "source_page": 162,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-101",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Weruh Alam, Kewan, Omah lan Tokoh"
+      },
+      {
+        "group": 8,
+        "topic": "Weruh ula akeh",
+        "meaning": "Miturut teks: dawa umur.",
+        "tags": "weruh alam kewan omah weruh ula akeh",
+        "source_page": 162,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-102",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Weruh Alam, Kewan, Omah lan Tokoh"
+      },
+      {
+        "group": 8,
+        "topic": "Weruh kreteg",
+        "meaning": "Miturut teks: oleh pagaweyan.",
+        "tags": "weruh alam kewan omah weruh kreteg",
+        "source_page": 162,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-103",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Weruh Alam, Kewan, Omah lan Tokoh"
+      },
+      {
+        "group": 8,
+        "topic": "Weruh kreteg tugel",
+        "meaning": "Miturut teks: digandhengake karo kapaten anak utawa putu.",
+        "tags": "weruh alam kewan omah weruh kreteg tugel",
+        "source_page": 162,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-104",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Weruh Alam, Kewan, Omah lan Tokoh"
+      },
+      {
+        "group": 8,
+        "topic": "Weruh kali banyune cilik bening",
+        "meaning": "Miturut teks: oleh arta.",
+        "tags": "weruh alam kewan omah weruh kali banyune cilik bening",
+        "source_page": 162,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-105",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Weruh Alam, Kewan, Omah lan Tokoh"
+      },
+      {
+        "group": 8,
+        "topic": "Weruh banyu mili mentas teka",
+        "meaning": "Miturut teks: oleh pangkat.",
+        "tags": "weruh alam kewan omah weruh banyu mili mentas teka",
+        "source_page": 162,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-106",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Weruh Alam, Kewan, Omah lan Tokoh"
+      },
+      {
+        "group": 8,
+        "topic": "Weruh telaga akeh banyune",
+        "meaning": "Miturut teks: oleh pagaweyan.",
+        "tags": "weruh alam kewan omah weruh telaga akeh banyune",
+        "source_page": 162,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-107",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Weruh Alam, Kewan, Omah lan Tokoh"
+      },
+      {
+        "group": 8,
+        "topic": "Weruh kali banjir",
+        "meaning": "Miturut teks: oleh rejeki.",
+        "tags": "weruh alam kewan omah weruh kali banjir",
+        "source_page": 162,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-108",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Weruh Alam, Kewan, Omah lan Tokoh"
+      },
+      {
+        "group": 8,
+        "topic": "Weruh sumur ana iwake",
+        "meaning": "Miturut teks: nemu untung.",
+        "tags": "weruh alam kewan omah weruh sumur ana iwake",
+        "source_page": 162,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-109",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Weruh Alam, Kewan, Omah lan Tokoh"
+      },
+      {
+        "group": 8,
+        "topic": "Weruh sumur banyune bening utawa ngombe",
+        "meaning": "Miturut teks: luwar duka lan oleh ngelmu.",
+        "tags": "weruh alam kewan omah weruh sumur banyune bening utawa ngombe",
+        "source_page": 162,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-110",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Weruh Alam, Kewan, Omah lan Tokoh"
+      },
+      {
+        "group": 8,
+        "topic": "Weruh sumur temboke rusak",
+        "meaning": "Miturut teks: cilaka gedhe.",
+        "tags": "weruh alam kewan omah weruh sumur temboke rusak",
+        "source_page": 162,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-111",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Weruh Alam, Kewan, Omah lan Tokoh"
+      },
+      {
+        "group": 8,
+        "topic": "Krungu ombak segara utawa gludhug",
+        "meaning": "Miturut teks: arep lara.",
+        "tags": "weruh alam kewan omah krungu ombak segara utawa gludhug",
+        "source_page": 162,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-112",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Weruh Alam, Kewan, Omah lan Tokoh"
+      },
+      {
+        "group": 8,
+        "topic": "Weruh omah akeh tai",
+        "meaning": "Miturut teks: oleh rejeki.",
+        "tags": "weruh alam kewan omah weruh omah akeh tai",
+        "source_page": 162,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-113",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Weruh Alam, Kewan, Omah lan Tokoh"
+      },
+      {
+        "group": 8,
+        "topic": "Weruh daging sairis",
+        "meaning": "Miturut teks: oleh kabecikan.",
+        "tags": "weruh alam kewan omah weruh daging sairis",
+        "source_page": 162,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-114",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Weruh Alam, Kewan, Omah lan Tokoh"
+      },
+      {
+        "group": 8,
+        "topic": "Weruh tanah utawa gunung jugrug",
+        "meaning": "Miturut teks: kasusahan.",
+        "tags": "weruh alam kewan omah weruh tanah utawa gunung jugrug",
+        "source_page": 162,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-115",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Weruh Alam, Kewan, Omah lan Tokoh"
+      },
+      {
+        "group": 8,
+        "topic": "Weruh ula mandi",
+        "meaning": "Miturut teks: satrune menang padune.",
+        "tags": "weruh alam kewan omah weruh ula mandi",
+        "source_page": 162,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-116",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Weruh Alam, Kewan, Omah lan Tokoh"
+      },
+      {
+        "group": 9,
+        "topic": "Srengenge utawa rembulan ngalami prahara",
+        "meaning": "Miturut teks: kasusahan utawa rusake negara.",
+        "tags": "srengenge rembulan mega srengenge utawa rembulan ngalami prahara",
+        "source_page": 162,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-117",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Srengenge, Rembulan, Mega lan Lintang"
+      },
+      {
+        "group": 9,
+        "topic": "Srengenge utawa rembulan tumurun ing omah",
+        "meaning": "Miturut teks: oleh kanugrahan gedhe.",
+        "tags": "srengenge rembulan mega srengenge utawa rembulan tumurun ing omah",
+        "source_page": 162,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-118",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Srengenge, Rembulan, Mega lan Lintang"
+      },
+      {
+        "group": 9,
+        "topic": "Srengenge utawa rembulan sigar separo",
+        "meaning": "Miturut teks: ana sulaya para panguwasa.",
+        "tags": "srengenge rembulan mega srengenge utawa rembulan sigar separo",
+        "source_page": 162,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-119",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Srengenge, Rembulan, Mega lan Lintang"
+      },
+      {
+        "group": 9,
+        "topic": "Mega tiba",
+        "meaning": "Miturut teks: desa murah pangan.",
+        "tags": "srengenge rembulan mega mega tiba",
+        "source_page": 162,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-120",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Srengenge, Rembulan, Mega lan Lintang"
+      },
+      {
+        "group": 9,
+        "topic": "Lintang kemukus tiba ing omah",
+        "meaning": "Miturut teks: untung lan oleh ganjaran.",
+        "tags": "srengenge rembulan mega lintang kemukus tiba ing omah",
+        "source_page": 162,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-121",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Srengenge, Rembulan, Mega lan Lintang"
+      },
+      {
+        "group": 9,
+        "topic": "Wit gedhe rubuh",
+        "meaning": "Miturut teks: kena prakara utawa rusake desa.",
+        "tags": "srengenge rembulan mega wit gedhe rubuh",
+        "source_page": 162,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-122",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Srengenge, Rembulan, Mega lan Lintang"
+      },
+      {
+        "group": 10,
+        "topic": "Nganggo kembang",
+        "meaning": "Miturut teks: disihi wong.",
+        "tags": "kembang wewangian slametan nganggo kembang",
+        "source_page": 162,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-123",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Kembang, Wewangian lan Slametan"
+      },
+      {
+        "group": 10,
+        "topic": "Nganggo wangi kasturi utawa regulo",
+        "meaning": "Miturut teks: lara enggal waras.",
+        "tags": "kembang wewangian slametan nganggo wangi kasturi utawa regulo",
+        "source_page": 162,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-124",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Kembang, Wewangian lan Slametan"
+      },
+      {
+        "group": 10,
+        "topic": "Sirah disoki wewangian",
+        "meaning": "Miturut teks: oleh rejeki.",
+        "tags": "kembang wewangian slametan sirah disoki wewangian",
+        "source_page": 162,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-125",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Kembang, Wewangian lan Slametan"
+      },
+      {
+        "group": 10,
+        "topic": "Ngawe lara awake dhewe",
+        "meaning": "Miturut teks: rahayu lan slamet.",
+        "tags": "kembang wewangian slametan ngawe lara awake dhewe",
+        "source_page": 162,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-126",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Kembang, Wewangian lan Slametan"
+      },
+      {
+        "group": 10,
+        "topic": "Ngawe slametan",
+        "meaning": "Miturut teks: yen main, menang.",
+        "tags": "kembang wewangian slametan ngawe slametan",
+        "source_page": 162,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-127",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Kembang, Wewangian lan Slametan"
+      },
+      {
+        "group": 11,
+        "topic": "Lunga kaji",
+        "meaning": "Miturut teks: sampurna pagaweyane.",
+        "tags": "lelungan lunga kaji",
+        "source_page": 162,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-128",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Lelungan"
+      },
+      {
+        "group": 11,
+        "topic": "Lunga adoh",
+        "meaning": "Miturut teks: nemu lara.",
+        "tags": "lelungan lunga adoh",
+        "source_page": 162,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-129",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Lelungan"
+      },
+      {
+        "group": 11,
+        "topic": "Lunga adoh banjur enggal mulih",
+        "meaning": "Miturut teks: gampang rejekine.",
+        "tags": "lelungan lunga adoh banjur enggal mulih",
+        "source_page": 162,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-130",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Lelungan"
+      },
+      {
+        "group": 11,
+        "topic": "Lunga pasar",
+        "meaning": "Miturut teks: oleh arta.",
+        "tags": "lelungan lunga pasar",
+        "source_page": 162,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-131",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Lelungan"
+      },
+      {
+        "group": 11,
+        "topic": "Lumaku banjur tiba",
+        "meaning": "Miturut teks: ilang pangkate.",
+        "tags": "lelungan lumaku banjur tiba",
+        "source_page": 162,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-132",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Lelungan"
+      },
+      {
+        "group": 11,
+        "topic": "Lumaku kalangan pager",
+        "meaning": "Miturut teks: ora ketekan karepe.",
+        "tags": "lelungan lumaku kalangan pager",
+        "source_page": 162,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-133",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Lelungan"
+      },
+      {
+        "group": 11,
+        "topic": "Lumayu banjur tiba",
+        "meaning": "Miturut teks: leren saka pagaweyane.",
+        "tags": "lelungan lumayu banjur tiba",
+        "source_page": 162,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-134",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Lelungan"
+      },
+      {
+        "group": 12,
+        "topic": "Andhudhuk lemah",
+        "meaning": "Miturut teks: arep padu.",
+        "tags": "lemah kubur andhudhuk lemah",
+        "source_page": 163,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-135",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Lemah, Kubur lan Pangupakara"
+      },
+      {
+        "group": 12,
+        "topic": "Andhudhuk kalen",
+        "meaning": "Miturut teks: oleh rejeki.",
+        "tags": "lemah kubur andhudhuk kalen",
+        "source_page": 163,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-136",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Lemah, Kubur lan Pangupakara"
+      },
+      {
+        "group": 12,
+        "topic": "Andhudhuk kubure wong mati",
+        "meaning": "Miturut teks: oleh untung saka permainan.",
+        "tags": "lemah kubur andhudhuk kubure wong mati",
+        "source_page": 163,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-137",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Lemah, Kubur lan Pangupakara"
+      },
+      {
+        "group": 12,
+        "topic": "Ngurug dalan",
+        "meaning": "Miturut teks: kelangan arta.",
+        "tags": "lemah kubur ngurug dalan",
+        "source_page": 163,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-138",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Lemah, Kubur lan Pangupakara"
+      },
+      {
+        "group": 12,
+        "topic": "Ngrata lemah",
+        "meaning": "Miturut teks: luwar susahe.",
+        "tags": "lemah kubur ngrata lemah",
+        "source_page": 163,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-139",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Lemah, Kubur lan Pangupakara"
+      },
+      {
+        "group": 12,
+        "topic": "Ngupakara wong mati",
+        "meaning": "Miturut teks: oleh arta akeh.",
+        "tags": "lemah kubur ngupakara wong mati",
+        "source_page": 163,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-140",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Lemah, Kubur lan Pangupakara"
+      },
+      {
+        "group": 12,
+        "topic": "Ketemu bangke wis mambu",
+        "meaning": "Miturut teks: susah amarga dhuwit.",
+        "tags": "lemah kubur ketemu bangke wis mambu",
+        "source_page": 163,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-141",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Lemah, Kubur lan Pangupakara"
+      },
+      {
+        "group": 13,
+        "topic": "Dirusak utawa dipilara wong",
+        "meaning": "Miturut teks: nemu rekasa.",
+        "tags": "ditindakake wong dirusak utawa dipilara wong",
+        "source_page": 163,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-142",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Tumindak Wong Marang Sing Ngimpi"
+      },
+      {
+        "group": 13,
+        "topic": "Dingengeri wong wadon",
+        "meaning": "Miturut teks: oleh wesi aji.",
+        "tags": "ditindakake wong dingengeri wong wadon",
+        "source_page": 163,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-143",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Tumindak Wong Marang Sing Ngimpi"
+      },
+      {
+        "group": 13,
+        "topic": "Digebug kayu tunggak",
+        "meaning": "Miturut teks: oleh rejeki.",
+        "tags": "ditindakake wong digebug kayu tunggak",
+        "source_page": 163,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-144",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Tumindak Wong Marang Sing Ngimpi"
+      },
+      {
+        "group": 13,
+        "topic": "Dicakot kewan",
+        "meaning": "Miturut teks: disihi wong akeh.",
+        "tags": "ditindakake wong dicakot kewan",
+        "source_page": 163,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-145",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Tumindak Wong Marang Sing Ngimpi"
+      },
+      {
+        "group": 13,
+        "topic": "Ditiliki omahe",
+        "meaning": "Miturut teks: disanak penghulu.",
+        "tags": "ditindakake wong ditiliki omahe",
+        "source_page": 163,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-146",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Tumindak Wong Marang Sing Ngimpi"
+      },
+      {
+        "group": 13,
+        "topic": "Diwenehi beras utawa pari",
+        "meaning": "Miturut teks: nemu pakewuh gedhe.",
+        "tags": "ditindakake wong diwenehi beras utawa pari",
+        "source_page": 163,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-147",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Tumindak Wong Marang Sing Ngimpi"
+      },
+      {
+        "group": 13,
+        "topic": "Ditabok",
+        "meaning": "Miturut teks: nemu susah.",
+        "tags": "ditindakake wong ditabok",
+        "source_page": 163,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-148",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Tumindak Wong Marang Sing Ngimpi"
+      },
+      {
+        "group": 13,
+        "topic": "Dioyak maling",
+        "meaning": "Miturut teks: oleh arta.",
+        "tags": "ditindakake wong dioyak maling",
+        "source_page": 163,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-149",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Tumindak Wong Marang Sing Ngimpi"
+      },
+      {
+        "group": 13,
+        "topic": "Dipisuhi utawa diuneni ala",
+        "meaning": "Miturut teks: oleh arta.",
+        "tags": "ditindakake wong dipisuhi utawa diuneni ala",
+        "source_page": 163,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-150",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Tumindak Wong Marang Sing Ngimpi"
+      },
+      {
+        "group": 13,
+        "topic": "Dikon ngenggoni omahe wong",
+        "meaning": "Miturut teks: oleh pangkat.",
+        "tags": "ditindakake wong dikon ngenggoni omahe wong",
+        "source_page": 163,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-151",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Tumindak Wong Marang Sing Ngimpi"
+      },
+      {
+        "group": 13,
+        "topic": "Diundang wong",
+        "meaning": "Miturut teks: oleh untung.",
+        "tags": "ditindakake wong diundang wong",
+        "source_page": 163,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-152",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Tumindak Wong Marang Sing Ngimpi"
+      },
+      {
+        "group": 13,
+        "topic": "Diundang wong agung kanthi pratandha kaprabon",
+        "meaning": "Miturut teks: oleh pangkat.",
+        "tags": "ditindakake wong diundang wong agung kanthi pratandha kaprabon",
+        "source_page": 163,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-153",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Tumindak Wong Marang Sing Ngimpi"
+      },
+      {
+        "group": 14,
+        "topic": "Tatu awake",
+        "meaning": "Miturut teks: oleh rejeki.",
+        "tags": "awak badan tatu awake",
+        "source_page": 163,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-154",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Awak / Badan"
+      },
+      {
+        "group": 14,
+        "topic": "Awake ditatoni wong",
+        "meaning": "Miturut teks: kacilakan.",
+        "tags": "awak badan awake ditatoni wong",
+        "source_page": 163,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-155",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Awak / Badan"
+      },
+      {
+        "group": 14,
+        "topic": "Awake gumetar lara",
+        "meaning": "Miturut teks: katekan bebaya.",
+        "tags": "awak badan awake gumetar lara",
+        "source_page": 163,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-156",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Awak / Badan"
+      },
+      {
+        "group": 14,
+        "topic": "Awake kebak tuma",
+        "meaning": "Miturut teks: yen main, menang.",
+        "tags": "awak badan awake kebak tuma",
+        "source_page": 163,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-157",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Awak / Badan"
+      },
+      {
+        "group": 14,
+        "topic": "Tangane katumpangake wong",
+        "meaning": "Miturut teks: kanggep wong gedhe.",
+        "tags": "awak badan tangane katumpangake wong",
+        "source_page": 163,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-158",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Awak / Badan"
+      },
+      {
+        "group": 14,
+        "topic": "Sirahe ditumpangi tangane wong",
+        "meaning": "Miturut teks: katekan karepe.",
+        "tags": "awak badan sirahe ditumpangi tangane wong",
+        "source_page": 163,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-159",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Awak / Badan"
+      },
+      {
+        "group": 14,
+        "topic": "Awake kabanda",
+        "meaning": "Miturut teks: nemu lara.",
+        "tags": "awak badan awake kabanda",
+        "source_page": 163,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-160",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Awak / Badan"
+      },
+      {
+        "group": 14,
+        "topic": "Kaboyong mungsuh",
+        "meaning": "Miturut teks: diulihake saka paran.",
+        "tags": "awak badan kaboyong mungsuh",
+        "source_page": 163,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-161",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Awak / Badan"
+      },
+      {
+        "group": 14,
+        "topic": "Awake mundhak cilik",
+        "meaning": "Miturut teks: nemu susah.",
+        "tags": "awak badan awake mundhak cilik",
+        "source_page": 163,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-162",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Awak / Badan"
+      },
+      {
+        "group": 14,
+        "topic": "Awake mundhak gedhe",
+        "meaning": "Miturut teks: katekan karepe.",
+        "tags": "awak badan awake mundhak gedhe",
+        "source_page": 163,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-163",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Awak / Badan"
+      },
+      {
+        "group": 14,
+        "topic": "Drijine metu getihe",
+        "meaning": "Miturut teks: oleh arta.",
+        "tags": "awak badan drijine metu getihe",
+        "source_page": 163,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-164",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Awak / Badan"
+      },
+      {
+        "group": 14,
+        "topic": "Cangkeme metu wulune",
+        "meaning": "Miturut teks: oleh arta.",
+        "tags": "awak badan cangkeme metu wulune",
+        "source_page": 163,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-165",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Awak / Badan"
+      },
+      {
+        "group": 14,
+        "topic": "Sirahe metu sungu loro",
+        "meaning": "Miturut teks: keringan lan mulya.",
+        "tags": "awak badan sirahe metu sungu loro",
+        "source_page": 163,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-166",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Awak / Badan"
+      },
+      {
+        "group": 14,
+        "topic": "Rambute sirah rontog",
+        "meaning": "Miturut teks: kacilakan.",
+        "tags": "awak badan rambute sirah rontog",
+        "source_page": 163,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-167",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Awak / Badan"
+      },
+      {
+        "group": 14,
+        "topic": "Untune rontog",
+        "meaning": "Miturut teks: digandhengake karo kapaten.",
+        "tags": "awak badan untune rontog",
+        "source_page": 163,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-168",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Awak / Badan"
+      },
+      {
+        "group": 15,
+        "topic": "Duwe dhayoh lara",
+        "meaning": "Miturut teks: oleh pitungan.",
+        "tags": "duwe kewan iwak duwe dhayoh lara",
+        "source_page": 163,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-169",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Duwe, Kewan lan Iwak"
+      },
+      {
+        "group": 15,
+        "topic": "Duwe jago",
+        "meaning": "Miturut teks: arep duwe anak lanang.",
+        "tags": "duwe kewan iwak duwe jago",
+        "source_page": 163,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-170",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Duwe, Kewan lan Iwak"
+      },
+      {
+        "group": 15,
+        "topic": "Duwe pitik utawa manuk",
+        "meaning": "Miturut teks: bojone arep meteng.",
+        "tags": "duwe kewan iwak duwe pitik utawa manuk",
+        "source_page": 163,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-171",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Duwe, Kewan lan Iwak"
+      },
+      {
+        "group": 15,
+        "topic": "Nyekel iwak loh utawa iwak mas",
+        "meaning": "Miturut teks: oleh arta akeh.",
+        "tags": "duwe kewan iwak nyekel iwak loh utawa iwak mas",
+        "source_page": 163,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-172",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Duwe, Kewan lan Iwak"
+      },
+      {
+        "group": 16,
+        "topic": "Katemu Nabi",
+        "meaning": "Miturut teks: oleh drajat.",
+        "tags": "ketemu katemu nabi",
+        "source_page": 163,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-173",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Ketemu / Nemu"
+      },
+      {
+        "group": 16,
+        "topic": "Ngimpi sawise tengah wengi",
+        "meaning": "Miturut teks: oleh kasekten.",
+        "tags": "ketemu ngimpi sawise tengah wengi",
+        "source_page": 163,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-174",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Ketemu / Nemu"
+      },
+      {
+        "group": 16,
+        "topic": "Ketemu wong sing durung tau weruh",
+        "meaning": "Miturut teks: katekan karepe.",
+        "tags": "ketemu ketemu wong sing durung tau weruh",
+        "source_page": 163,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-175",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Ketemu / Nemu"
+      },
+      {
+        "group": 16,
+        "topic": "Ketemu bapak utawa anak",
+        "meaning": "Miturut teks: nemu seneng.",
+        "tags": "ketemu ketemu bapak utawa anak",
+        "source_page": 163,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-176",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Ketemu / Nemu"
+      },
+      {
+        "group": 16,
+        "topic": "Nemu dhuwit",
+        "meaning": "Miturut teks: arep lara sambang.",
+        "tags": "ketemu nemu dhuwit",
+        "source_page": 163,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-177",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Ketemu / Nemu"
+      },
+      {
+        "group": 17,
+        "topic": "Nunggang prau",
+        "meaning": "Miturut teks: nemu duka cipta.",
+        "tags": "tunggangan prau jaran kareta nunggang prau",
+        "source_page": 163,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-178",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Tunggangan, Prau, Jaran lan Kareta"
+      },
+      {
+        "group": 17,
+        "topic": "Nunggang prau ing segara banjur kerem",
+        "meaning": "Miturut teks: kacilakan desane.",
+        "tags": "tunggangan prau jaran kareta nunggang prau ing segara banjur kerem",
+        "source_page": 163,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-179",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Tunggangan, Prau, Jaran lan Kareta"
+      },
+      {
+        "group": 17,
+        "topic": "Nunggang prau layar rikat",
+        "meaning": "Miturut teks: oleh rejeki.",
+        "tags": "tunggangan prau jaran kareta nunggang prau layar rikat",
+        "source_page": 163,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-180",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Tunggangan, Prau, Jaran lan Kareta"
+      },
+      {
+        "group": 17,
+        "topic": "Nunggang jaran",
+        "meaning": "Miturut teks: susah.",
+        "tags": "tunggangan prau jaran kareta nunggang jaran",
+        "source_page": 163,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-181",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Tunggangan, Prau, Jaran lan Kareta"
+      },
+      {
+        "group": 17,
+        "topic": "Nunggang kareta utawa kareta mlebu omah",
+        "meaning": "Miturut teks: susah.",
+        "tags": "tunggangan prau jaran kareta nunggang kareta utawa kareta mlebu omah",
+        "source_page": 163,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-182",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Tunggangan, Prau, Jaran lan Kareta"
+      },
+      {
+        "group": 18,
+        "topic": "Nunggoni wong mati bisa gumuyu",
+        "meaning": "Miturut teks: lara enggal waras.",
+        "tags": "mati padudon penganten nunggoni wong mati bisa gumuyu",
+        "source_page": 163,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-183",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Pati, Padudon lan Penganten"
+      },
+      {
+        "group": 18,
+        "topic": "Mateni wong nganggo golok",
+        "meaning": "Miturut teks: yen adu jago, menang.",
+        "tags": "mati padudon penganten mateni wong nganggo golok",
+        "source_page": 163,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-184",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Pati, Padudon lan Penganten"
+      },
+      {
+        "group": 18,
+        "topic": "Kerengan karo wong wadon nganggo gaman",
+        "meaning": "Miturut teks: oleh untung.",
+        "tags": "mati padudon penganten kerengan karo wong wadon nganggo gaman",
+        "source_page": 163,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-185",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Pati, Padudon lan Penganten"
+      },
+      {
+        "group": 18,
+        "topic": "Ngedum dhuwit karo bojo",
+        "meaning": "Miturut teks: pasangan arep pegatan.",
+        "tags": "mati padudon penganten ngedum dhuwit karo bojo",
+        "source_page": 163,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-186",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Pati, Padudon lan Penganten"
+      },
+      {
+        "group": 18,
+        "topic": "Nganteni bojo",
+        "meaning": "Miturut teks: ana rembug.",
+        "tags": "mati padudon penganten nganteni bojo",
+        "source_page": 163,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-187",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Pati, Padudon lan Penganten"
+      },
+      {
+        "group": 18,
+        "topic": "Nganteni wong utawa ngunen-uneni",
+        "meaning": "Miturut teks: nemu susah.",
+        "tags": "mati padudon penganten nganteni wong utawa ngunen-uneni",
+        "source_page": 163,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-188",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Pati, Padudon lan Penganten"
+      },
+      {
+        "group": 18,
+        "topic": "Lara payah",
+        "meaning": "Miturut teks: nemu slamet.",
+        "tags": "mati padudon penganten lara payah",
+        "source_page": 163,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-189",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Pati, Padudon lan Penganten"
+      },
+      {
+        "group": 18,
+        "topic": "Karubuhan kayu",
+        "meaning": "Miturut teks: karusakan.",
+        "tags": "mati padudon penganten karubuhan kayu",
+        "source_page": 163,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-190",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Pati, Padudon lan Penganten"
+      },
+      {
+        "group": 18,
+        "topic": "Weruh penganten diarak wong akeh",
+        "meaning": "Miturut teks: digandhengake karo pati.",
+        "tags": "mati padudon penganten weruh penganten diarak wong akeh",
+        "source_page": 164,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-191",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Pati, Padudon lan Penganten"
+      },
+      {
+        "group": 18,
+        "topic": "Weruh penganten wis ditemokake lan nganggo ageman raja keputren",
+        "meaning": "Miturut teks: oleh kanugrahan.",
+        "tags": "mati padudon penganten weruh penganten wis ditemokake lan nganggo ageman raja keputren",
+        "source_page": 164,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-192",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Pati, Padudon lan Penganten"
+      },
+      {
+        "group": 19,
+        "topic": "Metu saka alas",
+        "meaning": "Miturut teks: kelangan.",
+        "tags": "tumindak warna-warni metu saka alas",
+        "source_page": 164,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-193",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Tumindak Warna-warni"
+      },
+      {
+        "group": 19,
+        "topic": "Ngobong alas",
+        "meaning": "Miturut teks: jaya gedhe.",
+        "tags": "tumindak warna-warni ngobong alas",
+        "source_page": 164,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-194",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Tumindak Warna-warni"
+      },
+      {
+        "group": 19,
+        "topic": "Perang sabil",
+        "meaning": "Miturut teks: tentrem lan sampurna pagaweyane.",
+        "tags": "tumindak warna-warni perang sabil",
+        "source_page": 164,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-195",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Tumindak Warna-warni"
+      },
+      {
+        "group": 19,
+        "topic": "Salat nganti tutug",
+        "meaning": "Miturut teks: rinilan ing Allah.",
+        "tags": "tumindak warna-warni salat nganti tutug",
+        "source_page": 164,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-196",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Tumindak Warna-warni"
+      },
+      {
+        "group": 19,
+        "topic": "Tetembangan",
+        "meaning": "Miturut teks: nemu susah.",
+        "tags": "tumindak warna-warni tetembangan",
+        "source_page": 164,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-197",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Tumindak Warna-warni"
+      },
+      {
+        "group": 19,
+        "topic": "Nangis ing omah",
+        "meaning": "Miturut teks: nemu seneng.",
+        "tags": "tumindak warna-warni nangis ing omah",
+        "source_page": 164,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-198",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Tumindak Warna-warni"
+      },
+      {
+        "group": 19,
+        "topic": "Nangis ing dalan",
+        "meaning": "Miturut teks: nemu susah.",
+        "tags": "tumindak warna-warni nangis ing dalan",
+        "source_page": 164,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-199",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Tumindak Warna-warni"
+      },
+      {
+        "group": 19,
+        "topic": "Wewuda",
+        "meaning": "Miturut teks: nemu kawirangan.",
+        "tags": "tumindak warna-warni wewuda",
+        "source_page": 164,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-200",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Tumindak Warna-warni"
+      },
+      {
+        "group": 19,
+        "topic": "Jogedan",
+        "meaning": "Miturut teks: nemu bebaya.",
+        "tags": "tumindak warna-warni jogedan",
+        "source_page": 164,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-201",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Tumindak Warna-warni"
+      },
+      {
+        "group": 19,
+        "topic": "Nyebul suling",
+        "meaning": "Miturut teks: tentrem atine.",
+        "tags": "tumindak warna-warni nyebul suling",
+        "source_page": 164,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-202",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Tumindak Warna-warni"
+      },
+      {
+        "group": 19,
+        "topic": "Nginang",
+        "meaning": "Miturut teks: arep kerusakan.",
+        "tags": "tumindak warna-warni nginang",
+        "source_page": 164,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-203",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Tumindak Warna-warni"
+      },
+      {
+        "group": 19,
+        "topic": "Lungguh ing pakunjaran",
+        "meaning": "Miturut teks: luwar susahe.",
+        "tags": "tumindak warna-warni lungguh ing pakunjaran",
+        "source_page": 164,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-204",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Tumindak Warna-warni"
+      },
+      {
+        "group": 19,
+        "topic": "Ngising",
+        "meaning": "Miturut teks: arep kelangan.",
+        "tags": "tumindak warna-warni ngising",
+        "source_page": 164,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-205",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Tumindak Warna-warni"
+      },
+      {
+        "group": 19,
+        "topic": "Turu ing lemah",
+        "meaning": "Miturut teks: nemu seneng.",
+        "tags": "tumindak warna-warni turu ing lemah",
+        "source_page": 164,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-206",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Tumindak Warna-warni"
+      },
+      {
+        "group": 19,
+        "topic": "Ngrumati wong tuwa",
+        "meaning": "Miturut teks: oleh rejeki.",
+        "tags": "tumindak warna-warni ngrumati wong tuwa",
+        "source_page": 164,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-207",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Tumindak Warna-warni"
+      },
+      {
+        "group": 19,
+        "topic": "Tali kesampirake",
+        "meaning": "Miturut teks: oleh rejeki.",
+        "tags": "tumindak warna-warni tali kesampirake",
+        "source_page": 164,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-208",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Tumindak Warna-warni"
+      },
+      {
+        "group": 19,
+        "topic": "Menek wit-witan",
+        "meaning": "Miturut teks: digandhengake karo pati.",
+        "tags": "tumindak warna-warni menek wit-witan",
+        "source_page": 164,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-209",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Tumindak Warna-warni"
+      },
+      {
+        "group": 19,
+        "topic": "Ngundhuh krambil",
+        "meaning": "Miturut teks: arep lara.",
+        "tags": "tumindak warna-warni ngundhuh krambil",
+        "source_page": 164,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-210",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Tumindak Warna-warni"
+      },
+      {
+        "group": 19,
+        "topic": "Barang bengkong dibenerake",
+        "meaning": "Miturut teks: ilang susahe.",
+        "tags": "tumindak warna-warni barang bengkong dibenerake",
+        "source_page": 164,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-211",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Tumindak Warna-warni"
+      },
+      {
+        "group": 19,
+        "topic": "Njupuk watu dilebokake ing omah",
+        "meaning": "Miturut teks: oleh rejeki.",
+        "tags": "tumindak warna-warni njupuk watu dilebokake ing omah",
+        "source_page": 164,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-212",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Tumindak Warna-warni"
+      },
+      {
+        "group": 19,
+        "topic": "Nyembelih kebo",
+        "meaning": "Miturut teks: oleh arta.",
+        "tags": "tumindak warna-warni nyembelih kebo",
+        "source_page": 164,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-213",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Tumindak Warna-warni"
+      },
+      {
+        "group": 19,
+        "topic": "Negor wit-witan",
+        "meaning": "Miturut teks: arep lara.",
+        "tags": "tumindak warna-warni negor wit-witan",
+        "source_page": 164,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-214",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Tumindak Warna-warni"
+      },
+      {
+        "group": 19,
+        "topic": "Lumaku karo bojo wadon",
+        "meaning": "Miturut teks: digandhengake karo kelangan.",
+        "tags": "tumindak warna-warni lumaku karo bojo wadon",
+        "source_page": 164,
+        "verification_status": "SOURCE_VERIFIED",
+        "entry_id": "mimpi-215",
+        "source_id": "BETALJEMUR_223_NGIMPI",
+        "group_title": "Tumindak Warna-warni"
+      }
+    ],
+    "petungan": {
+      "cycle3": [
+        "Sasmitaningroh",
+        "Daradasih",
+        "Cakrabawa"
+      ],
+      "effective": [
+        "Sasmitaningroh",
+        "Daradasih"
+      ],
+      "cycle4": [
+        "dina",
+        "sasi",
+        "taun",
+        "windu"
+      ],
+      "verification_status": "SOURCE_VERIFIED"
+    },
+    "scope_note": "Indeks 215 motif saka 19 kelompok No. 223. Tembung ing UI minangka ringkesan/parafrasa sumber, dudu salinan dawa lan dudu klaim ilmiah. Petungan impèn dipisah minangka formula tradisional."
+  },
+  "kedutan": {
+    "status": "ACTIVE",
+    "source_id": "BETALJEMUR_222_KEDUT",
+    "entries": [
+      {
+        "entry_id": "kedut-001",
+        "no": 1,
+        "label": "Saranduning awak kabeh",
+        "category": "Sirah & Pasuryan",
+        "meaning": "Bakal weruh kaendahan",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 157,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-002",
+        "no": 2,
+        "label": "Sirah",
+        "category": "Sirah & Pasuryan",
+        "meaning": "Bakal oleh dahulat/pangestu ratu",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 157,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-003",
+        "no": 3,
+        "label": "Embun-embunan",
+        "category": "Sirah & Pasuryan",
+        "meaning": "Bakal dadi mantri",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 157,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-004",
+        "no": 4,
+        "label": "Bathuk tengen",
+        "category": "Sirah & Pasuryan",
+        "meaning": "Bakal oleh arta",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 157,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-005",
+        "no": 5,
+        "label": "Bathuk kiwa",
+        "category": "Sirah & Pasuryan",
+        "meaning": "Bakal nemu suka",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 157,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-006",
+        "no": 6,
+        "label": "Alis tengen",
+        "category": "Sirah & Pasuryan",
+        "meaning": "Bakal oleh arta",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 157,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-007",
+        "no": 7,
+        "label": "Alis kiwa",
+        "category": "Sirah & Pasuryan",
+        "meaning": "Bakal ketemu kekasih",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 157,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-008",
+        "no": 8,
+        "label": "Tlapukan mripat tengen dhuwur",
+        "category": "Sirah & Pasuryan",
+        "meaning": "Bakal oleh arta",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 157,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-009",
+        "no": 9,
+        "label": "Tlapukan mripat tengen ngisor",
+        "category": "Sirah & Pasuryan",
+        "meaning": "Bakal nemu kasusahan",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 157,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-010",
+        "no": 10,
+        "label": "Tlapukan mripat kiwa dhuwur",
+        "category": "Sirah & Pasuryan",
+        "meaning": "Bakal oleh kabecikan",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 157,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-011",
+        "no": 11,
+        "label": "Tlapukan mripat kiwa ngisor",
+        "category": "Sirah & Pasuryan",
+        "meaning": "Bakal nangis",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 157,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-012",
+        "no": 12,
+        "label": "Tadhahluh tengen",
+        "category": "Sirah & Pasuryan",
+        "meaning": "Bakal nangis",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 157,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-013",
+        "no": 13,
+        "label": "Tadhahluh kiwa",
+        "category": "Sirah & Pasuryan",
+        "meaning": "Luwar saka prihatin",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 157,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-014",
+        "no": 14,
+        "label": "Papadoning mripat tengen",
+        "category": "Sirah & Pasuryan",
+        "meaning": "Bakal ndeleng kekasih",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 157,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-015",
+        "no": 15,
+        "label": "Papadoning mripat kiwa",
+        "category": "Sirah & Pasuryan",
+        "meaning": "Bakal kasusahan",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 157,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-016",
+        "no": 16,
+        "label": "Wrejilan mripat tengen",
+        "category": "Sirah & Pasuryan",
+        "meaning": "Bakal nangisi wong mati",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 157,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-017",
+        "no": 17,
+        "label": "Wrejilan mripat kiwa",
+        "category": "Sirah & Pasuryan",
+        "meaning": "Bakal ndeleng wong saka desa",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 157,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-018",
+        "no": 18,
+        "label": "Pipi tengen",
+        "category": "Sirah & Pasuryan",
+        "meaning": "Bakal diparingi gawe wong",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 157,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-019",
+        "no": 19,
+        "label": "Pipi kiwa",
+        "category": "Sirah & Pasuryan",
+        "meaning": "Bakal lara",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 157,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-020",
+        "no": 20,
+        "label": "Irung sisih tengen",
+        "category": "Sirah & Pasuryan",
+        "meaning": "Bakal oleh arta halal",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 157,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-021",
+        "no": 21,
+        "label": "Irung sisih kiwa",
+        "category": "Sirah & Pasuryan",
+        "meaning": "Bakal ketemu kekasih",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 157,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-022",
+        "no": 22,
+        "label": "Lambe tengen dhuwur",
+        "category": "Sirah & Pasuryan",
+        "meaning": "Bakal oleh pangan",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 157,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-023",
+        "no": 23,
+        "label": "Lambe tengen ngisor",
+        "category": "Sirah & Pasuryan",
+        "meaning": "Awake bakal kepenak",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 157,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-024",
+        "no": 24,
+        "label": "Lambe kiwa dhuwur",
+        "category": "Sirah & Pasuryan",
+        "meaning": "Bakal rerembugan karo sanak",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 158,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-025",
+        "no": 25,
+        "label": "Lambe kiwa ngisor",
+        "category": "Sirah & Pasuryan",
+        "meaning": "Bakal oleh pagaweyan becik",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 158,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-026",
+        "no": 26,
+        "label": "Tengah lambe dhuwur",
+        "category": "Sirah & Pasuryan",
+        "meaning": "Bakal tukaran",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 158,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-027",
+        "no": 27,
+        "label": "Tengah lambe ngisor",
+        "category": "Sirah & Pasuryan",
+        "meaning": "Bakal mangan enak",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 158,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-028",
+        "no": 28,
+        "label": "Kuping tengen",
+        "category": "Sirah & Pasuryan",
+        "meaning": "Bakal ketemu sanak",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 158,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-029",
+        "no": 29,
+        "label": "Kuping kiwa",
+        "category": "Sirah & Pasuryan",
+        "meaning": "Bakal nemu ujar/kabar becik",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 158,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-030",
+        "no": 30,
+        "label": "Janggut tengen",
+        "category": "Sirah & Pasuryan",
+        "meaning": "Bakal dimumule wong agung",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 158,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-031",
+        "no": 31,
+        "label": "Janggut kiwa",
+        "category": "Sirah & Pasuryan",
+        "meaning": "Bakal ketemu wong agung lan diparingi pagaweyan",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 158,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-032",
+        "no": 32,
+        "label": "Gulu tengen",
+        "category": "Gulu & Badan",
+        "meaning": "Bakal lara epeh (istilah sumber)",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 158,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-033",
+        "no": 33,
+        "label": "Gulu kiwa",
+        "category": "Gulu & Badan",
+        "meaning": "Bakal lara nanging enggal waras",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 158,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-034",
+        "no": 34,
+        "label": "Pundhak tengen",
+        "category": "Gulu & Badan",
+        "meaning": "Krabate bakal lara",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 158,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-035",
+        "no": 35,
+        "label": "Pundhak kiwa",
+        "category": "Gulu & Badan",
+        "meaning": "Bakal dimumule wong wadon",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 158,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-036",
+        "no": 36,
+        "label": "Pundhak kiwa-tengen",
+        "category": "Gulu & Badan",
+        "meaning": "Bakal lara",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 158,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-037",
+        "no": 37,
+        "label": "Bau tengen",
+        "category": "Gulu & Badan",
+        "meaning": "Bakal tukaran",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 158,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-038",
+        "no": 38,
+        "label": "Bau kiwa",
+        "category": "Gulu & Badan",
+        "meaning": "Bakal lara",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 158,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-039",
+        "no": 39,
+        "label": "Geger kiwa",
+        "category": "Gulu & Badan",
+        "meaning": "Bakal nemu kabegjan",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 158,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-040",
+        "no": 40,
+        "label": "Geger tengen",
+        "category": "Gulu & Badan",
+        "meaning": "Ana wong teka arep utang dhuwit",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 158,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-041",
+        "no": 41,
+        "label": "Ula-ula/geger tengah",
+        "category": "Gulu & Badan",
+        "meaning": "Bakal lara utawa susah",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 158,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-042",
+        "no": 42,
+        "label": "Dhadha tengen",
+        "category": "Gulu & Badan",
+        "meaning": "Bakal ketemu kekasih",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 158,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-043",
+        "no": 43,
+        "label": "Dhadha kiwa",
+        "category": "Gulu & Badan",
+        "meaning": "Bakal weruh wanita ayu banget",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 158,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-044",
+        "no": 44,
+        "label": "Dhadha tengah",
+        "category": "Gulu & Badan",
+        "meaning": "Bakal oleh kabegjan",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 158,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-045",
+        "no": 45,
+        "label": "Susu tengen",
+        "category": "Gulu & Badan",
+        "meaning": "Bakal oleh arta",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 158,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-046",
+        "no": 46,
+        "label": "Susu kiwa",
+        "category": "Gulu & Badan",
+        "meaning": "Bakal katekan mantri",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 158,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-047",
+        "no": 47,
+        "label": "Weteng tengen",
+        "category": "Gulu & Badan",
+        "meaning": "Bakal oleh rejeki akeh",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 158,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-048",
+        "no": 48,
+        "label": "Weteng kiwa",
+        "category": "Gulu & Badan",
+        "meaning": "Bakal oleh arta akeh",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 158,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-049",
+        "no": 49,
+        "label": "Puser/wudel",
+        "category": "Gulu & Badan",
+        "meaning": "Bakal oleh kanugrahaning Allah",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 158,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-050",
+        "no": 50,
+        "label": "Kekempong tengen",
+        "category": "Gulu & Badan",
+        "meaning": "Bakal oleh wanita",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 158,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-051",
+        "no": 51,
+        "label": "Kekempong kiwa",
+        "category": "Gulu & Badan",
+        "meaning": "Bakal duwe anak",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 158,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-052",
+        "no": 52,
+        "label": "Ati",
+        "category": "Gulu & Badan",
+        "meaning": "Bakal oleh arta",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 158,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-053",
+        "no": 53,
+        "label": "Tangan tengen utawa kiwa",
+        "category": "Tangan & Driji",
+        "meaning": "Bakal oleh arta",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 158,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-054",
+        "no": 54,
+        "label": "Epek-epek tengen",
+        "category": "Tangan & Driji",
+        "meaning": "Bakal oleh arta",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 158,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-055",
+        "no": 55,
+        "label": "Epek-epek kiwa",
+        "category": "Tangan & Driji",
+        "meaning": "Bakal oleh bathi saka dol-tinuku",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 158,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-056",
+        "no": 56,
+        "label": "Lengen tengen",
+        "category": "Tangan & Driji",
+        "meaning": "Bakal oleh rejeki",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 158,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-057",
+        "no": 57,
+        "label": "Lengen kiwa",
+        "category": "Tangan & Driji",
+        "meaning": "Bakal oleh arta",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 158,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-058",
+        "no": 58,
+        "label": "Sikut tengen",
+        "category": "Tangan & Driji",
+        "meaning": "Ati bakal ora kepenak",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 158,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-059",
+        "no": 59,
+        "label": "Sikut kiwa",
+        "category": "Tangan & Driji",
+        "meaning": "Bakal oleh duka",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 158,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-060",
+        "no": 60,
+        "label": "Driji manis tengen",
+        "category": "Tangan & Driji",
+        "meaning": "Bakal oleh arta",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 158,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-061",
+        "no": 61,
+        "label": "Driji manis kiwa",
+        "category": "Tangan & Driji",
+        "meaning": "Bakal oleh wanita",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 158,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-062",
+        "no": 62,
+        "label": "Jenthik tengen",
+        "category": "Tangan & Driji",
+        "meaning": "Bakal dipupu wong",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 158,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-063",
+        "no": 63,
+        "label": "Jenthik kiwa",
+        "category": "Tangan & Driji",
+        "meaning": "Karep bakal ditampa wong",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 158,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-064",
+        "no": 64,
+        "label": "Sela driji tangan tengen",
+        "category": "Tangan & Driji",
+        "meaning": "Bakal oleh seneng",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 158,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-065",
+        "no": 65,
+        "label": "Sela driji tangan kiwa",
+        "category": "Tangan & Driji",
+        "meaning": "Bakal kinasihan wong gedhe",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 158,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-066",
+        "no": 66,
+        "label": "Jempol tangan tengen",
+        "category": "Tangan & Driji",
+        "meaning": "Bakal oleh bojo becik",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 158,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-067",
+        "no": 67,
+        "label": "Jempol tangan kiwa",
+        "category": "Tangan & Driji",
+        "meaning": "Bakal oleh jodho",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 158,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-068",
+        "no": 68,
+        "label": "Panudhing tangan kiwa",
+        "category": "Tangan & Driji",
+        "meaning": "Bakal kawirangan",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 158,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-069",
+        "no": 69,
+        "label": "Panudhing tangan tengen",
+        "category": "Tangan & Driji",
+        "meaning": "Bakal oleh pagaweyan",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 159,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-070",
+        "no": 70,
+        "label": "Panunggul tangan tengen",
+        "category": "Tangan & Driji",
+        "meaning": "Bakal lara",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 159,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-071",
+        "no": 71,
+        "label": "Panunggul tangan kiwa",
+        "category": "Tangan & Driji",
+        "meaning": "Bakal susah",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 159,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-072",
+        "no": 72,
+        "label": "Lambung tengen",
+        "category": "Pinggang & Sikil",
+        "meaning": "Bakal nemu susah",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 159,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-073",
+        "no": 73,
+        "label": "Lambung kiwa",
+        "category": "Pinggang & Sikil",
+        "meaning": "Bakal muring-muring",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 159,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-074",
+        "no": 74,
+        "label": "Bangkekan tengen",
+        "category": "Pinggang & Sikil",
+        "meaning": "Bakal oleh kabecikan",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 159,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-075",
+        "no": 75,
+        "label": "Bangkekan kiwa",
+        "category": "Pinggang & Sikil",
+        "meaning": "Bakal duwe rasa asih marang wong liya",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 159,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-076",
+        "no": 76,
+        "label": "Purus tengen",
+        "category": "Pinggang & Sikil",
+        "meaning": "Bakal jimak",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 159,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-077",
+        "no": 77,
+        "label": "Purus kiwa",
+        "category": "Pinggang & Sikil",
+        "meaning": "Bakal dadi pangulu",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 159,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-078",
+        "no": 78,
+        "label": "Bokong tengen",
+        "category": "Pinggang & Sikil",
+        "meaning": "Ana wong bakal teka",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 159,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-079",
+        "no": 79,
+        "label": "Bokong kiwa",
+        "category": "Pinggang & Sikil",
+        "meaning": "Sihing Allah bakal teka",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 159,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-080",
+        "no": 80,
+        "label": "Bokong wanita, tengen utawa kiwa",
+        "category": "Pinggang & Sikil",
+        "meaning": "Miturut sumber: bakal oleh guru laki/bojo",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 159,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-081",
+        "no": 81,
+        "label": "Pupu tengen",
+        "category": "Pinggang & Sikil",
+        "meaning": "Bakal lumaku utawa tetemon karo wong wadon",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 159,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-082",
+        "no": 82,
+        "label": "Pupu kiwa",
+        "category": "Pinggang & Sikil",
+        "meaning": "Ana wong bakal nggawa arta; yen lara, nggawa tamba",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 159,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-083",
+        "no": 83,
+        "label": "Cicingklok tengen",
+        "category": "Pinggang & Sikil",
+        "meaning": "Bakal dimumule wong",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 159,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-084",
+        "no": 84,
+        "label": "Cicingklok kiwa",
+        "category": "Pinggang & Sikil",
+        "meaning": "Bakal oleh arta",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 159,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-085",
+        "no": 85,
+        "label": "Wentis tengen",
+        "category": "Pinggang & Sikil",
+        "meaning": "Bakal tukaran",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 159,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-086",
+        "no": 86,
+        "label": "Wentis kiwa",
+        "category": "Pinggang & Sikil",
+        "meaning": "Bakal ketemu sanak",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 159,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-087",
+        "no": 87,
+        "label": "Gares tengen",
+        "category": "Pinggang & Sikil",
+        "meaning": "Bakal lelungan",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 159,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-088",
+        "no": 88,
+        "label": "Gares kiwa",
+        "category": "Pinggang & Sikil",
+        "meaning": "Bakal diundang wong",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 159,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-089",
+        "no": 89,
+        "label": "Dlamakan tengen",
+        "category": "Pinggang & Sikil",
+        "meaning": "Bakal nemu serik",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 159,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-090",
+        "no": 90,
+        "label": "Dlamakan kiwa",
+        "category": "Pinggang & Sikil",
+        "meaning": "Bakal lelungan adoh",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 159,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-091",
+        "no": 91,
+        "label": "Sela driji sikil tengen",
+        "category": "Pinggang & Sikil",
+        "meaning": "Bakal oleh gawe",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 159,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-092",
+        "no": 92,
+        "label": "Sela driji sikil kiwa",
+        "category": "Pinggang & Sikil",
+        "meaning": "Bakal oleh jodho",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 159,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-093",
+        "no": 93,
+        "label": "Sikil tengen utawa kiwa",
+        "category": "Pinggang & Sikil",
+        "meaning": "Bakal oleh arta utawa katekan priyayi",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 159,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-094",
+        "no": 94,
+        "label": "Wawadi",
+        "category": "Liyane",
+        "meaning": "Teks sumber maca “duwèké arep ora bisa kawelu”. Teges tembung pungkasan durung dipesthekake; frasa sumber ditampilake supaya ora digawe-gawe.",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 159,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Wacan arkais/ora cetha; ora dimodernisasi kanthi tebakan."
+      },
+      {
+        "entry_id": "kedut-095",
+        "no": 95,
+        "label": "Jubur",
+        "category": "Liyane",
+        "meaning": "Bakal nemu lara",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 159,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-096",
+        "no": 96,
+        "label": "Gorokan tengen",
+        "category": "Liyane",
+        "meaning": "Bakal nemu bebaya",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 159,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-097",
+        "no": 97,
+        "label": "Gorokan kiwa",
+        "category": "Liyane",
+        "meaning": "Bakal nemu kasusahan gedhe",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 159,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-098",
+        "no": 98,
+        "label": "Githok tengen",
+        "category": "Liyane",
+        "meaning": "Bakal nemu untung",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 159,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-099",
+        "no": 99,
+        "label": "Githok kiwa",
+        "category": "Liyane",
+        "meaning": "Bakal weweh",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 159,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-100",
+        "no": 100,
+        "label": "Pagelangan tangan kiwa",
+        "category": "Liyane",
+        "meaning": "Bakal kinasihan wong agung",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 159,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      },
+      {
+        "entry_id": "kedut-101",
+        "no": 101,
+        "label": "Pagelangan tangan tengen",
+        "category": "Liyane",
+        "meaning": "Bakal oleh wahyu becik",
+        "source_id": "BETALJEMUR_222_KEDUT",
+        "source_page": 159,
+        "verification_status": "SOURCE_VERIFIED",
+        "variant_note": "Ora ana cathetan varian tambahan ing dataset source-gated iki."
+      }
+    ],
+    "coverage": {
+      "entries": 101,
+      "source_pages": "157–159",
+      "verification_status": "SOURCE_VERIFIED"
+    }
+  },
+  "sasmita": {
+    "status": "ACTIVE",
+    "source_id": "BETALJEMUR_224_228_SASMITA",
+    "ati_kedher": [
+      {
+        "slot": "06-08",
+        "day": "Ana rembug nyenengake",
+        "night": "Ana wong tetuling"
+      },
+      {
+        "slot": "08-10",
+        "day": "Ana wanita njaluk dipèk bojo",
+        "night": "Ana ujar ala, aja ditimbangi"
+      },
+      {
+        "slot": "10-12",
+        "day": "Diundang rame-rame",
+        "night": "Anake wadon dilamar"
+      },
+      {
+        "slot": "12-14",
+        "day": "Disenengi wanita",
+        "night": "Ana wong wawadul"
+      },
+      {
+        "slot": "14-16",
+        "day": "Nemu kauntungan",
+        "night": "Diundang mangan arep slametan"
+      }
+    ],
+    "trataban": [
+      {
+        "slot": "06-07",
+        "day": "Kumpulan mangan",
+        "night": "Oleh kabar becik"
+      },
+      {
+        "slot": "07-08",
+        "day": "Arep kesusahan utawa kacilakan",
+        "night": "Ketemu mitra adoh"
+      },
+      {
+        "slot": "08-09",
+        "day": "Oleh rembug becik",
+        "night": "Wong sugih arep tetulung"
+      },
+      {
+        "slot": "09-10",
+        "day": "Mitra teka, rembug becik",
+        "night": "Tampa kabar gawe seneng"
+      },
+      {
+        "slot": "10-11",
+        "day": "Sanak teka slamet",
+        "night": "Dicatur ala"
+      },
+      {
+        "slot": "11-12",
+        "day": "Oleh warta becik",
+        "night": "Wong teka nata pagaweyan"
+      },
+      {
+        "slot": "12-13",
+        "day": "Kumpulan mangan",
+        "night": "Arep ana dhayoh"
+      },
+      {
+        "slot": "13-14",
+        "day": "Oleh arta utawa seneng",
+        "night": "Arep seneng"
+      },
+      {
+        "slot": "14-15",
+        "day": "Dirasani becik",
+        "night": "Ana kabar becik"
+      },
+      {
+        "slot": "15-16",
+        "day": "Arep tukaran",
+        "night": "Arep kacilakan"
+      },
+      {
+        "slot": "16-17",
+        "day": "Oleh rembug becik",
+        "night": "Dhayoh teka becik"
+      },
+      {
+        "slot": "17-18",
+        "day": "Arep kelangan arta",
+        "night": "Arep oleh dhuwit"
+      }
+    ],
+    "lali": [
+      {
+        "slot": "06-08",
+        "day": "Arep lara awak utawa kelangan",
+        "night": "Arep kena prakara, nanging ora kelangan dhuwit"
+      },
+      {
+        "slot": "08-10",
+        "day": "Ing omah bakal ana wanita lunga, nanging eling becik",
+        "night": "Ketemu wong pangkat lan oleh dhuwit"
+      },
+      {
+        "slot": "10-12",
+        "day": "Sanak adoh teka mbayar utang utawa ana kabar bathi",
+        "night": "Yen lanang: diundang slametan; yen wadon: ana wong teka nglamar"
+      },
+      {
+        "slot": "12-14",
+        "day": "Kaget weruh getih utawa geni nanging ora kacilakan",
+        "night": "Arep kelangan lan susah ati"
+      },
+      {
+        "slot": "14-16",
+        "day": "Sanak teka nggawa barang; yen dituku dianggep bathi",
+        "night": "Ana wong golek mantu nanging ora kadadeyan"
+      },
+      {
+        "slot": "16-18",
+        "day": "Dhayoh saka adoh nginep nanging atine dianggep ora bener",
+        "night": "Ketemu kanca lawas lan diajak mangan enak"
+      }
+    ],
+    "kuping_muni": {
+      "slots": [
+        "06-07",
+        "07-08",
+        "08-09",
+        "09-10",
+        "10-11",
+        "11-12",
+        "12-13",
+        "13-14",
+        "14-15",
+        "15-16",
+        "16-17",
+        "17-18"
+      ],
+      "values": {
+        "kiwa_awan": [
+          "Kadhayohan",
+          "Lumaku adoh",
+          "Sadulur teka",
+          "Arep ana begjane",
+          "Nemu slamet",
+          "Sadulur teka",
+          "Arep lara",
+          "Kelangan sadulur adoh",
+          "Dhayoh teka",
+          "Arep lumaku",
+          "Sadulur teka",
+          "Begja gedhe"
+        ],
+        "tengen_awan": [
+          "Kangelan",
+          "Dirasani wong",
+          "Lunga adoh",
+          "Cilaka gedhe",
+          "Ana pradondi",
+          "Tampa layang",
+          "Sadulur adoh teka",
+          "Mangan enak",
+          "Kacilakan",
+          "Sadulur adoh teka",
+          "Arep lelungan",
+          "Gedhe begjane"
+        ],
+        "kiwa_bengi": [
+          "Nemu slamet",
+          "Dikasihi wanita",
+          "Kadhayohan",
+          "Diundang mangan enak",
+          "Oleh rejeki",
+          "Alangan gedhe",
+          "Sejane gampang",
+          "Ana rembug becik",
+          "Arep padu",
+          "Ana prakara",
+          "Oleh pagaweyan becik",
+          "Dhayoh sanak ana rembug"
+        ],
+        "tengen_bengi": [
+          "Kelangan",
+          "Dirasani sanak dhewe",
+          "Oleh rejeki",
+          "Gedhe begjane",
+          "Slamet",
+          "Ana wong dhemen",
+          "Sanak pitutur",
+          "Ana papadon",
+          "Slamet",
+          "Kelangan arta",
+          "Kelangan",
+          "Cilaka gedhe"
+        ]
+      }
+    },
+    "kuping_panas": {
+      "slots": [
+        "07-08",
+        "09-10",
+        "11-12",
+        "13-14",
+        "15-16",
+        "17-18"
+      ],
+      "values": {
+        "kiwa_awan": [
+          "Ana prakara",
+          "Ana paekan",
+          "Dagange payu",
+          "Rembugan becik",
+          "Rembugan wigati",
+          "Diajak mangan enak"
+        ],
+        "tengen_awan": [
+          "Papadon",
+          "Kelangan",
+          "Oleh rejeki",
+          "Kadhayohan",
+          "Katekan wanita",
+          "Oleh kauntungan"
+        ],
+        "kiwa_bengi": [
+          "Arep prakara",
+          "Kelangan",
+          "Wong tuwane teka",
+          "Oleh rejeki akeh",
+          "Dirasani wanita",
+          "Wong tulung becik"
+        ],
+        "tengen_bengi": [
+          "Dipitrah wong",
+          "Dirasani wong",
+          "Katekan mantri",
+          "Nemu mukti",
+          "Diundang mangan enak",
+          "Katekan sanak"
+        ]
+      }
+    },
+    "coverage": {
+      "ati_kedher_slots": 5,
+      "trataban_slots": 12,
+      "lali_slots": 6,
+      "kuping_muni_slots": 12,
+      "kuping_panas_slots": 6,
+      "source_pages": "164–166",
+      "verification_status": "SOURCE_VERIFIED"
+    }
+  }
+}

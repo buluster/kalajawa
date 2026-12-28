@@ -1,0 +1,163 @@
+{
+  "schema_version": "0.4",
+  "sources": [
+    {
+      "title": "Pawukon, Padmasusastra, 1903",
+      "url": "https://www.sastra.org/bahasa-dan-budaya/pawukon-dan-primbon/214-pawukon-padmasusastra-1903-38",
+      "supports": [
+        "Sengkan-turunan definitions",
+        "Rakam formula",
+        "Pancasuda",
+        "Paarasan",
+        "Samparwangke",
+        "Paringkelan"
+      ]
+    },
+    {
+      "title": "Primbon Jawa Pawukon, Tanaya, 1972",
+      "url": "https://www.sastra.org/bahasa-dan-budaya/pawukon-dan-primbon/213-primbon-jawa-pawukon-tanaya-1972-608",
+      "supports": [
+        "210-day daily Wariga Gemet cross-check",
+        "Kamarrokam daily values (reference table; not derived from Padmasusastra Rakam formula)",
+        "Sengkan-turunan event positions",
+        "Sarik Agung positions"
+      ]
+    }
+  ],
+  "rakam": {
+    "day_neptu": {
+      "Jemuwah": 1,
+      "Setu": 2,
+      "Ahad": 3,
+      "Senen": 4,
+      "Selasa": 5,
+      "Rebo": 6,
+      "Kemis": 7
+    },
+    "pasaran_neptu": {
+      "Kliwon": 1,
+      "Legi": 2,
+      "Pahing": 3,
+      "Pon": 4,
+      "Wage": 5
+    },
+    "modulus": 6,
+    "padmasusastra_names": {
+      "1": "Kala Tinantang",
+      "2": "Demang Kandhuruan",
+      "3": "Sanggar Waringin",
+      "4": "Mantri Sinaroja",
+      "5": "Macan Ketawang",
+      "6": "Nuju Pati"
+    },
+    "note": "Rakam engine follows Padmasusastra 1903 only. Kamarrokam in Tanaya 1972 is a separate daily Wariga table and is not computed from this formula."
+  },
+  "sengkan_turunan": {
+    "event_count_per_210": 70,
+    "entities": [
+      "Sapi Gumarang",
+      "Kuthilapas",
+      "Cèlèng Têmbalung",
+      "Asu Ajag",
+      "Srigati"
+    ],
+    "movements": [
+      "tumurun",
+      "sumêngka"
+    ],
+    "note": "Positions are fixed to Pawukon day index based on Tanaya 1972 daily table and 30-day recurrence visible in the source."
+  },
+  "sarik_agung": {
+    "positions": [
+      {
+        "index": 24,
+        "label": "Kurantil Rebo Legi"
+      },
+      {
+        "index": 73,
+        "label": "Galungan Rebo Kliwon"
+      },
+      {
+        "index": 122,
+        "label": "Marakeh Rebo Wage"
+      },
+      {
+        "index": 171,
+        "label": "Bala Rebo Pon"
+      }
+    ]
+  },
+  "kamarrokam_tanaya": {
+    "method": "35-combination lookup",
+    "coverage": "35 unique dina+pasaran combinations = full 210-day Pawukon coverage",
+    "source": "Primbon Jawa Pawukon, Tanaya, 1972",
+    "source_section": "Wariga gêmêt; Wuku Sinta–Tolu",
+    "note": "Kept separate from Rakam Padmasusastra 1903."
+  },
+  "pranata_mangsa": {
+    "method": "fixed solar-date boundaries with Gregorian leap-day handling in Kawolu",
+    "sourceProfile": "PRANATA_MANGSA_SOLAR_STANDARD",
+    "boundaries": [
+      [
+        "Kasa",
+        "22/06",
+        "01/08"
+      ],
+      [
+        "Karo",
+        "02/08",
+        "24/08"
+      ],
+      [
+        "Katelu",
+        "25/08",
+        "17/09"
+      ],
+      [
+        "Kapat",
+        "18/09",
+        "12/10"
+      ],
+      [
+        "Kalima",
+        "13/10",
+        "08/11"
+      ],
+      [
+        "Kanem",
+        "09/11",
+        "21/12"
+      ],
+      [
+        "Kapitu",
+        "22/12",
+        "02/02"
+      ],
+      [
+        "Kawolu",
+        "03/02",
+        "28/02 (29/02 taun kabisat)"
+      ],
+      [
+        "Kasanga",
+        "01/03",
+        "25/03"
+      ],
+      [
+        "Kasadasa",
+        "26/03",
+        "18/04"
+      ],
+      [
+        "Dhesta",
+        "19/04",
+        "11/05"
+      ],
+      [
+        "Sadha",
+        "12/05",
+        "21/06"
+      ]
+    ]
+  }
+}

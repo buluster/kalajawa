@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="jv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#20332d">
+  <meta name="color-scheme" content="light">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="description" content="Kalender Jawa &amp; Pawukon untuk weton, neptu, wuku, taun, windu, kurup, Pranata Mangsa, Pawukon, lan kawruh tradisional berbasis sumber.">
+  <meta name="robots" content="index,follow">
+  <meta name="application-name" content="Kalender Jawa &amp; Pawukon">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="format-detection" content="telephone=no">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Kalender Jawa &amp; Pawukon">
+  <meta property="og:title" content="Kalender Jawa &amp; Pawukon">
+  <meta property="og:description" content="Kalender Jawa &amp; Pawukon untuk weton, neptu, wuku, taun, windu, kurup, Pranata Mangsa, Pawukon, lan kawruh tradisional berbasis sumber.">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Kalender Jawa &amp; Pawukon">
+  <meta name="twitter:description" content="Kalender Jawa &amp; Pawukon untuk weton, neptu, wuku, taun, windu, kurup, Pranata Mangsa, Pawukon, lan kawruh tradisional berbasis sumber.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="icons/icon-192.png" sizes="192x192" type="image/png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon-180.png" sizes="180x180">
+  <link rel="stylesheet" href="styles.css">
+  <title>Kalender Jawa &amp; Pawukon</title>
+</head>
+<body>
+  <main class="app-shell">
+    <header class="hero hero-main">
+      <div class="hero-copy">
+        <div class="eyebrow">ꦏꦭꦺꦤ꧀ꦢꦼꦂ ꦗꦮ</div>
+        <h1>Kalender Jawa & Pawukon</h1>
+        <p class="subtitle">Saptawara • Pancawara • Weton • Wuku • Taun • Windu • Kurup</p>
+        <div class="status-row">
+          <span id="networkBadge" class="badge">Online</span>
+        </div>
+      </div>
+      <div class="hero-scenery" aria-hidden="true">
+        <span class="hero-sun"></span>
+        <span class="hero-mountain hero-mountain-back"></span>
+        <span class="hero-mountain hero-mountain-front"></span>
+        <span class="hero-temple hero-temple-a"></span>
+        <span class="hero-temple hero-temple-b"></span>
+      </div>
+    </header>
+
+    <nav class="module-nav" aria-label="Modul utama">
+      <a class="active" aria-current="page" href="index.html"><span aria-hidden="true">▣</span>Kalender</a>
+      <a href="firasat.html"><span aria-hidden="true">◇</span>Firasat</a>
+      <a href="naga-dina.html"><span aria-hidden="true">✥</span>Naga</a>
+      <a href="pawukon.html"><span aria-hidden="true">▦</span>30 Wuku</a>
+      <a href="kawruh.html"><span aria-hidden="true">▤</span>Kawruh</a>
+    </nav>
+
+    <section class="panel date-panel">
+      <div class="date-panel-grid">
+        <div class="date-main-control">
+          <label for="dateInput"><span class="control-icon" aria-hidden="true">▦</span>Pilih tanggal Masehi <span class="date-order-note">Dina – Sasi – Taun</span></label>
+          <div class="date-row">
+            <input id="dateInput" type="text" inputmode="text" autocomplete="off" maxlength="32" placeholder="03 Februari 2007" aria-describedby="dateHelp" aria-label="Tanggal Masehi, urutan dina sasi taun" />
+            <button id="searchBtn" type="button" aria-label="Cari tanggal">Cari</button>
+            <button id="todayBtn" type="button">Dina iki</button>
+          </div>
+        </div>
+        <div class="script-mode-row">
+          <label for="scriptMode"><span class="control-icon" aria-hidden="true">◇</span>Tampilan istilah</label>
+          <select id="scriptMode">
+            <option value="both">Kalihipun</option>
+            <option value="latin">Latin</option>
+            <option value="javanese">Aksara Jawa</option>
+          </select>
+        </div>
+      </div>
+      <p class="hint" id="dateHelp"><strong>Contoh: 03 Februari 2007.</strong> Bisa uga 03-02-2007 utawa 3/2/2007. <span class="hint-separator">•</span> Rentang referensi multi-kurup: 08-07-1633 s.d. 25-08-2052 (~419 taun). Status sumber ditampilake saben kurup.</p>
+    </section>
+
+    <section id="errorBox" class="error hidden" role="alert"></section>
+
+<section id="results" class="results hidden" aria-live="polite">
+      <article class="result-hero weton-feature">
+        <div class="weton-feature-grid">
+          <div class="weton-facts weton-facts-left">
+            <div class="weton-fact"><span class="fact-icon" aria-hidden="true">▦</span><div><span class="card-label">Tanggal Masehi</span><strong id="gregorianValue">—</strong></div></div>
+            <div class="weton-fact"><span class="fact-icon" aria-hidden="true">✧</span><div><span class="card-label">Dina / Saptawara</span><span id="saptawaraAksara" class="mini aksara-mini">—</span><strong id="saptawaraValue">—</strong></div></div>
+            <div class="weton-fact"><span class="fact-icon" aria-hidden="true">☼</span><div><span class="card-label">Pasaran / Pancawara</span><span id="pancawaraAksara" class="mini aksara-mini">—</span><strong id="pancawaraValue">—</strong></div></div>
+            <div class="weton-fact compact-fact"><span class="fact-icon" aria-hidden="true">◆</span><div><span class="card-label">Neptu</span><strong id="neptuValue">—</strong></div></div>
+          </div>
+
+          <div class="weton-centerpiece">
+            <div class="result-label">Dina iki <span>•</span> Weton</div>
+            <div id="wetonValue" class="weton-value" data-script-target="weton">—</div>
+            <div class="weton-ornament" aria-hidden="true"><span></span></div>
+            <div class="jawa-date-inline"><span>Tanggal Jawa</span><strong id="jawaDateValue">—</strong></div>
+          </div>
+
+          <div class="weton-facts weton-facts-right">
+            <div class="weton-fact"><span class="fact-icon" aria-hidden="true">✥</span><div><span class="card-label">Wuku</span><span id="wukuAksara" class="mini aksara-mini">—</span><strong id="wukuValue">—</strong></div></div>
+            <div class="weton-fact"><span class="fact-icon" aria-hidden="true">◉</span><div><span class="card-label">Taun Jawa</span><strong id="taunValue">—</strong></div></div>
+            <div class="weton-fact"><span class="fact-icon" aria-hidden="true">◈</span><div><span class="card-label">Windu</span><strong id="winduValue">—</strong></div></div>
+            <div class="weton-fact"><span class="fact-icon" aria-hidden="true">◒</span><div><span class="card-label">Kurup</span><strong id="kurupValue">—</strong></div></div>
+            <div class="weton-fact mangsa-fact"><span class="fact-icon" aria-hidden="true">❋</span><div><span class="card-label">Pranata Mangsa</span><strong id="mangsaValue">—</strong><span id="mangsaDetail" class="mini">—</span></div></div>
+          </div>
+        </div>
+      </article>
+
+      <section class="pawukon-today">
+        <h2>Rincian Pawukon</h2>
+        <div class="grid detail-grid">
+          <article class="card"><div class="card-label">Hastawara / Padewan</div><div id="padewanValue" class="card-value">—</div><div id="padewanMeaning" class="mini">—</div></article>
+          <article class="card"><div class="card-label">Sangawara / Padangon</div><div id="padangonValue" class="card-value">—</div><div id="padangonMeaning" class="mini">—</div></article>
+          <article class="card"><div class="card-label">Sadwara / Paringkelan</div><div id="paringkelValue" class="card-value">—</div><div id="ringkelType" class="mini">—</div></article>
+          <article class="card"><div class="card-label">Paarasan</div><div id="paarasanValue" class="card-value small">—</div><div id="paarasanTotal" class="mini">—</div></article>
+          <article class="card"><div class="card-label">Pancasuda</div><div id="pancasudaValue" class="card-value small">—</div><div id="pancasudaMeaning" class="mini">—</div></article>
+          <article class="card"><div class="card-label">Rakam · Padmasusastra 1903</div><div id="rakamValue" class="card-value small">—</div><div id="rakamVariant" class="mini">—</div></article>
+          <article class="card"><div class="card-label">Kamarrokam · Tanaya 1972</div><div id="kamarrokamValue" class="card-value small">—</div><div id="kamarrokamSource" class="mini">lookup Wariga Gêmêt</div></article>
+          <article class="card"><div class="card-label">Sêngkan-turunan</div><div id="sengkanValue" class="card-value small">—</div><div id="sengkanState" class="mini">—</div></article>
+        </div>
+        <div id="specialFlags" class="special-flags"></div>
+        <p class="hint">Petungan Pawukon ing ndhuwur sampun aktif. Delengen Sumber lan Metodologi kanggo provenance lan variasi sumber.</p>
+      </section>
+
+      <section class="jabung-panel detail-panel">
+        <h2>Jabung-wuku / Kalajaya-bumi</h2>
+        <div class="jabung-summary">
+          <div><span class="card-label">Pranah</span><strong id="jabungPosition">—</strong></div>
+          <div><span class="card-label">Pangreksa</span><strong id="jabungGuardian">—</strong></div>
+          <div><span class="card-label">Tri wuku</span><strong id="jabungTriad">—</strong></div>
+          <div><span class="card-label">Aksara simbolik</span><strong id="jabungSastra">—</strong></div>
+        </div>
+        <p id="jabungExtra" class="hint"></p>
+      </section>
+
+      <section class="detail-panel"><h2>Naga Dina / Taun / Sasi</h2><p id="nagaSummary">Sumber sedang dimuat.</p><p class="hint">Kawruh tradisional, bukan sains. <a id="nagaResultLink" href="naga-dina.html">Deleng kabeh varian lan sumber</a></p></section>
+      <div class="action-row">
+        <button id="explainBtn" class="secondary" type="button" aria-controls="explanationPanel" aria-expanded="false">Cara Petungan</button>
+        <button id="sourceBtn" class="secondary" type="button" aria-controls="sourcePanel" aria-expanded="false">Sumber</button>
+        <button id="installBtn" class="secondary hidden" type="button">Pasang Aplikasi</button>
+      </div>
+
+      <section id="explanationPanel" class="detail-panel hidden" role="region" aria-labelledby="explainBtn">
+        <h2>Cara Petungan</h2>
+        <ol id="explanationContent" class="steps"></ol>
+      </section>
+
+      <section id="sourcePanel" class="detail-panel hidden" role="region" aria-labelledby="sourceBtn">
+        <h2>Sumber & status</h2>
+        <p><strong>Core:</strong> profil KERATON_KINA_MULTI_KURUP (Amahgi, Amiswon, Aboge, Asapon).</p>
+        <p><strong>Patokan historis:</strong> 8 Juli 1633 = Jemuwah Legi, 1 Sura Alip 1555 Jawa. <strong>Patokan silang modern:</strong> 24 Maret 1936 = Selasa Pon, 1 Sura Alip 1867 Jawa.</p>
+        <p><strong>Pawukon:</strong> 30 wuku × 7 dina = 210 dina.</p>
+        <p><a href="sources.html">Bukak cathetan sumber proyek</a></p>
+      </section>
+    </section>
+
+    <section id="kjCalendar" class="panel kj-calendar-panel" aria-labelledby="kjCalendarTitle">
+      <div class="kj-calendar-heading">
+        <div>
+          <span class="kj-calendar-eyebrow">KALENDER JAWA</span>
+          <h2 id="kjCalendarTitle">Penanggalan Masehi lan Jawa</h2>
+          <p>Setiap tanggal menggunakan hasil perhitungan inti KalaJawa.</p>
+        </div>
+        <div class="kj-calendar-controls">
+          <button id="kjCalendarPrev" type="button" aria-label="Bulan sebelumnya">‹</button>
+          <button id="kjCalendarToday" type="button">Hari ini</button>
+          <button id="kjCalendarNext" type="button" aria-label="Bulan berikutnya">›</button>
+        </div>
+      </div>
+      <div id="kjCalendarMonth" class="kj-calendar-month" aria-live="polite"></div>
+      <div class="kj-calendar-weekdays" aria-hidden="true">
+        <span>Ahad</span><span>Senen</span><span>Selasa</span>
+        <span>Rebo</span><span>Kemis</span><span>Jemuwah</span><span>Setu</span>
+      </div>
+      <div id="kjCalendarGrid" class="kj-calendar-grid" aria-label="Tanggal dalam bulan"></div>
+      <p class="kj-calendar-note">Pilih tanggal untuk melihat perhitungan lengkap pada bagian hasil di atas kalender. Data mengikuti rentang referensi mesin KalaJawa.</p>
+    </section>
+
+    <nav class="bottom-links" aria-label="Informasi">
+      <a href="glossary.html">Glosarium</a>
+      <a href="methodology.html">Metodologi</a>
+      <a href="kawruh.html">Kawruh</a>
+      <a href="firasat.html">Firasat</a>
+      <a id="nagaLink" href="naga-dina.html">Naga Dina</a>
+      <a href="pawukon.html">30 Wuku</a>
+      <a href="sources.html">Sumber</a>
+      <a href="privacy.html">Privasi</a>
+    </nav>
+
+    <footer>Kalender Jawa & Pawukon • Web/PWA + Android-ready</footer>
+  </main>
+
+  <script src="calendar-core.js"></script>
+  <script src="date-input.js"></script>
+  <script src="pawukon-engine.js"></script>
+  <script src="pranata-mangsa.js"></script>
+  <script src="jabung-engine.js"></script>
+  <script src="traditional-modules.js"></script>
+  <script src="app.js"></script>
+<script src="pwa-init.js"></script>
+</body>
+</html>

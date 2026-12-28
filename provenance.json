@@ -1,0 +1,105 @@
+{
+  "schema_version": "0.2",
+  "app_version": "1.0.0-rc.13.2",
+  "principle": "Separate deterministic calculations, traditional-source data, and interpretive content.",
+  "modules": [
+    {
+      "module": "core_calendar",
+      "type": "deterministic",
+      "status": "MULTI_KURUP_PROJECT_REFERENCE",
+      "profile": "KERATON_KINA_MULTI_KURUP",
+      "supported_range": "1633-07-08..2052-08-25",
+      "note": "Historical kurup boundaries are source-profiled; secondary literature disagrees on some exact Gregorian transition dates."
+    },
+    {
+      "module": "pranata_mangsa",
+      "type": "deterministic_solar_calendar_mapping",
+      "status": "ACTIVE_UI",
+      "profile": "PRANATA_MANGSA_SOLAR_STANDARD",
+      "note": "Rendered on the main result card in RC11; no longer left blank after date calculation."
+    },
+    {
+      "module": "pawukon_210",
+      "type": "traditional_source_plus_cycle_rules",
+      "status": "AUDITED_210_INTERNAL_CONSISTENCY",
+      "sources": [
+        "Serat Centhini Jilid VIII",
+        "Pawukon Padmasusastra 1903",
+        "Primbon Jawa Pawukon Tanaya 1972"
+      ]
+    },
+    {
+      "module": "jabung_kalajaya",
+      "type": "traditional_source",
+      "status": "SOURCE_GROUNDED",
+      "sources": [
+        "Serat Centhini Jilid VIII"
+      ]
+    },
+    {
+      "module": "aksara_wuku",
+      "type": "manual_transliteration_mapping",
+      "status": "PROJECT_REVIEWED_NEEDS_FINAL_PHILOLOGICAL_REVIEW"
+    },
+    {
+      "module": "manuscript_1864",
+      "type": "visual_cross_check",
+      "status": "PARTIAL_MANUAL_AUDIT",
+      "note": "Not treated as fully transcribed."
+    },
+    {
+      "module": "firasat",
+      "type": "traditional_source_registry",
+      "status": "SOURCE_GATED_UI",
+      "sources": [
+        "Serat Centhini Jilid III",
+        "Kitab Pirasating Sujalma Miwah Katurangganing Wanita",
+        "Wirasat Sapii",
+        "Sêrat Ugêring Palakrama 1927",
+        "Serat Candrarini"
+      ],
+      "note": "Only source-verified/strong-parallel entries are exposed; candidate and unclear mappings remain hidden."
+    },
+    {
+      "module": "naga",
+      "type": "traditional_source_variants",
+      "status": "SOURCE_GATED_UI",
+      "sources": [
+        "Bauwarna Padmasusastra 1898",
+        "Sarine Basa Jawa (parallel)"
+      ],
+      "coverage": "Naga Dina I/II/III, Naga Taun I/II/III, Jatingarang, Naga Sasi"
+    },
+    {
+      "module": "firasat_mimpi",
+      "type": "traditional_source",
+      "status": "SOURCE_GATED_UI",
+      "source": "Kitab Primbon Betaljemur Adammakna No. 223",
+      "entries": 215,
+      "note": "215 source-gated motif summaries in 19 named groups, each with source page and entry ID, plus source-based dream petungan.",
+      "groups": 19
+    },
+    {
+      "module": "firasat_kedutan",
+      "type": "traditional_source",
+      "status": "SOURCE_GATED_UI",
+      "source": "Kitab Primbon Betaljemur Adammakna No. 222",
+      "entries": 101,
+      "note": "101 source-gated body-sign entries; ambiguous archaic wording is retained as uncertain rather than guessed."
+    },
+    {
+      "module": "sasmita_badan",
+      "type": "traditional_source",
+      "status": "SOURCE_GATED_UI",
+      "source": "Kitab Primbon Betaljemur Adammakna No. 224–228",
+      "coverage": [
+        "ati kedher",
+        "trataban",
+        "lali",
+        "kuping muni",
+        "kuping panas"
+      ],
+      "note": "All configured source-gated time slots render explicit text or an explicit no-entry message; UI does not leave a result blank."
+    }
+  ]
+}

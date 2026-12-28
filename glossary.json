@@ -1,0 +1,116 @@
+[
+  {
+    "term": "Weton",
+    "aksara": "ꦮꦼꦠꦺꦴꦤ꧀",
+    "definition": "Gabungan dina 7 lan pasaran 5; kombinasi padha bali saben 35 dina.",
+    "status": "core"
+  },
+  {
+    "term": "Neptu",
+    "aksara": "ꦤꦼꦥ꧀ꦠꦸ",
+    "definition": "Nilai angka kanggo dina utawa pasaran. Nilai bisa beda manut sistem petungan.",
+    "status": "core"
+  },
+  {
+    "term": "Wuku",
+    "aksara": "ꦮꦸꦏꦸ",
+    "definition": "Bagéan siklus Pawukon. Ana 30 wuku, saben wuku 7 dina.",
+    "status": "core"
+  },
+  {
+    "term": "Pawukon",
+    "aksara": "ꦥꦮꦸꦏꦺꦴꦤ꧀",
+    "definition": "Sistem siklus 210 dina, dumadi saka 30 wuku × 7 dina.",
+    "status": "core"
+  },
+  {
+    "term": "Windu",
+    "aksara": "ꦮꦶꦤ꧀ꦢꦸ",
+    "definition": "Siklus 8 taun Jawa: Alip, Ehe, Jimawal, Je, Dal, Be, Wawu, Jimakir.",
+    "status": "calendar"
+  },
+  {
+    "term": "Kurup",
+    "aksara": "ꦏꦸꦫꦸꦥ꧀",
+    "definition": "Patokan jangka panjang kanggo kalender Jawa lunar.",
+    "status": "calendar"
+  },
+  {
+    "term": "Padewan",
+    "aksara": "ꦥꦢꦺꦮꦤ꧀",
+    "definition": "Siklus jeneng Padewan ing petungan Pawukon.",
+    "status": "pawukon"
+  },
+  {
+    "term": "Padangon",
+    "aksara": "ꦥꦢꦔꦺꦴꦤ꧀",
+    "definition": "Siklus sangang jeneng ing Pawukon.",
+    "status": "pawukon"
+  },
+  {
+    "term": "Paringkelan",
+    "aksara": "ꦥꦫꦶꦁꦏꦼꦭꦤ꧀",
+    "definition": "Siklus enem dina: Tungle, Aryang, Wurukung, Paningron, Uwas, Mawulu.",
+    "status": "pawukon"
+  },
+  {
+    "term": "Taliwangke",
+    "aksara": "ꦠꦭꦶꦮꦁꦏꦺ",
+    "definition": "Tandha dina tartamtu ing Pawukon.",
+    "status": "pawukon"
+  },
+  {
+    "term": "Kaladite",
+    "aksara": "ꦏꦭꦢꦶꦠꦺ",
+    "definition": "Tandha Pawukon ing telung posisi tartamtu.",
+    "status": "pawukon"
+  },
+  {
+    "term": "Dhungulan",
+    "aksara": "ꦝꦸꦔꦸꦭꦤ꧀",
+    "definition": "Telu dina wiwitan Wuku Galungan kanthi perlakuan khusus ing Padewan.",
+    "status": "pawukon"
+  },
+  {
+    "term": "Samparwangke",
+    "aksara": "ꦱꦩ꧀ꦥꦂꦮꦁꦏꦺ",
+    "definition": "Tandha lima posisi tartamtu ing siklus Pawukon.",
+    "status": "pawukon"
+  },
+  {
+    "term": "Pancasuda",
+    "aksara": "ꦥꦚ꧀ꦕꦱꦸꦢ",
+    "definition": "Petungan neptu dina khusus Pancasuda + pasaran, banjur dipérang 7.",
+    "status": "petungan"
+  },
+  {
+    "term": "Paarasan",
+    "aksara": "ꦥꦄꦫꦱꦤ꧀",
+    "definition": "Klasifikasi saka jumlah neptu standar dina lan pasaran.",
+    "status": "petungan"
+  },
+  {
+    "term": "Rakam / Kamarrokam",
+    "aksara": "ꦫꦏꦩ꧀",
+    "definition": "Rakam: petungan Padmasusastra 1903 saka neptu khusus dina+pasaran, dibuwang 6. Kamarrokam Tanaya 1972 minangka nilai harian Wariga Gêmêt sing kapisah.",
+    "status": "petungan"
+  },
+  {
+    "term": "Sêngkan-turunan",
+    "aksara": "ꦱꦼꦁꦏꦤ꧀ ꦠꦸꦫꦸꦤꦤ꧀",
+    "definition": "Pola tumurun/sumêngka saka limang unsur ing 210 dina Pawukon.",
+    "status": "pawukon"
+  },
+  {
+    "term": "Jabung-wuku / Kalajaya-bumi",
+    "aksara": "ꦗꦧꦸꦁ ꦮꦸꦏꦸ",
+    "definition": "Pembagian 30 wuku dadi 10 kelompok, saben kelompok isi 3 wuku, miturut Serat Centhini.",
+    "status": "centhini"
+  },
+  {
+    "term": "Sarik Agung",
+    "aksara": "ꦱꦫꦶꦏ꧀ ꦲꦒꦸꦁ",
+    "definition": "Tandha khusus ing papat posisi tabel harian Tanaya 1972.",
+    "status": "pawukon"
+  }
+]

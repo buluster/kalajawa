@@ -1,0 +1,187 @@
+{
+  "schema_version": "0.1",
+  "title": "Jabung-wuku / Kalajaya-bumi",
+  "source": {
+    "title": "Serat Centhini Jilid VIII",
+    "section": "Pupuh 427 Dhandhanggula, pada 62-74",
+    "url": "https://ki-demang.com/centhini/index.php/isi-jilid-08/1492-06a-kaca-33-49"
+  },
+  "description": "30 wuku dibagi 10 kelompok, saben kelompok isi 3 wuku. Teks nyebut Jabung-wuku; ing kalangan pujangga uga kasebut Kalajaya-bumi.",
+  "groups": [
+    {
+      "id": "JABUNG_01_EAST",
+      "position": "Wetan bener / Timur",
+      "wuku": [
+        "Medangkungan",
+        "Sungsang",
+        "Watugunung"
+      ],
+      "guardian": "Bathara Mahadewa lan Mahadewi",
+      "pasaran": "Legi",
+      "city_material": "Perak",
+      "bird": "Kuntul",
+      "curtain": "Seta / putih",
+      "ocean": "Santen",
+      "sastra": "ha na ca ra ka",
+      "source_stanza": 63
+    },
+    {
+      "id": "JABUNG_02_SOUTH",
+      "position": "Kidul bener / Selatan",
+      "wuku": [
+        "Gumbreg",
+        "Pahang",
+        "Wugu"
+      ],
+      "guardian": "Sang Hyang Sambu lan Swagnyana Dewi",
+      "pasaran": "Pahing",
+      "city_material": "Swasa / tembaga",
+      "bird": null,
+      "curtain": "Rekta / abang",
+      "ocean": "Ludira / getih",
+      "sastra": "da ta sa wa la",
+      "source_stanza": 64
+    },
+    {
+      "id": "JABUNG_03_WEST",
+      "position": "Kulon bener / Barat",
+      "wuku": [
+        "Landhep",
+        "Kuningan",
+        "Wuye"
+      ],
+      "guardian": "Kamajaya lan Ratih",
+      "pasaran": "Pon",
+      "city_material": "Emas",
+      "bird": "Kepodhang",
+      "curtain": "Pita / kuning",
+      "ocean": "Madu",
+      "sastra": "pa dha ja ya nya",
+      "source_stanza": 65
+    },
+    {
+      "id": "JABUNG_04_NORTH",
+      "position": "Lor bener / Utara",
+      "wuku": [
+        "Marakeh",
+        "Kulawu",
+        "Warigagung"
+      ],
+      "guardian": "Sang Hyang Wisnu lan Bathari Sri",
+      "pasaran": "Wage",
+      "city_material": "Wesi / besi",
+      "bird": "Dhandhang",
+      "curtain": "Wulung / ireng",
+      "ocean": "Nila",
+      "sastra": "ma ga ba tha nga",
+      "source_stanza": 66
+    },
+    {
+      "id": "JABUNG_05_BELOW",
+      "position": "Tengah ngandhap / bawah",
+      "wuku": [
+        "Kurantil",
+        "Prangbakat",
+        "Mandasiya"
+      ],
+      "guardian": "Hyang Bayu lan Umi",
+      "pasaran": "Kliwon",
+      "city_material": "Prunggu / perunggu",
+      "bird": "Gogik",
+      "curtain": "Mancawarna",
+      "ocean": "Wedang",
+      "sastra": "ji ro lu pat ma",
+      "source_stanza": 67
+    },
+    {
+      "id": "JABUNG_06_ABOVE",
+      "position": "Ngantariksa, nginggil / atas",
+      "wuku": [
+        "Kuruwelut",
+        "Wayang",
+        "Warigalit"
+      ],
+      "guardian": "Surya lan Suranggana",
+      "pasaran": null,
+      "city_material": null,
+      "bird": null,
+      "curtain": null,
+      "ocean": null,
+      "sastra": "e la pa ya o",
+      "source_stanza": 68
+    },
+    {
+      "id": "JABUNG_07_SOUTHEAST",
+      "position": "Kidul-wetan / tenggara",
+      "wuku": [
+        "Wukir",
+        "Langkir",
+        "Manahil"
+      ],
+      "guardian": "Hyang Kuwera",
+      "pasaran": null,
+      "city_material": null,
+      "bird": null,
+      "curtain": null,
+      "ocean": null,
+      "sastra": "narasonya",
+      "source_stanza": 69
+    },
+    {
+      "id": "JABUNG_08_SOUTHWEST",
+      "position": "Kidul-kilen / barat daya",
+      "wuku": [
+        "Julungwangi",
+        "Tambir",
+        "Dukut"
+      ],
+      "guardian": "Bathara Mahayekti",
+      "pasaran": null,
+      "city_material": null,
+      "bird": null,
+      "curtain": null,
+      "ocean": null,
+      "sastra": "galdheya",
+      "source_stanza": 69
+    },
+    {
+      "id": "JABUNG_09_NORTHWEST",
+      "position": "Lor-kilen / barat laut",
+      "wuku": [
+        "Tolu",
+        "Bala",
+        "Julungpujut"
+      ],
+      "guardian": "Hyang Siwah",
+      "pasaran": null,
+      "city_material": null,
+      "bird": null,
+      "curtain": null,
+      "ocean": null,
+      "sastra": "nurwitri",
+      "source_stanza": 70
+    },
+    {
+      "id": "JABUNG_10_NORTHEAST",
+      "position": "Lor-wetan / timur laut",
+      "wuku": [
+        "Sinta",
+        "Maktal",
+        "Galungan"
+      ],
+      "guardian": "Hyang Prit-anjala",
+      "pasaran": null,
+      "city_material": null,
+      "bird": null,
+      "curtain": null,
+      "ocean": null,
+      "sastra": "bya bya",
+      "source_stanza": 71
+    }
+  ],
+  "warnings": [
+    "Atribut lengkap (pasaran, material kutha, manuk, langse, jaladri) kasebut cetha mung ing sawetara kelompok awal; field sing ora cetha disimpen null.",
+    "Sastra kanggo kelompok tenggara/barat daya/barat laut/timur laut ditranskripsi manut teks digital lan kudu dicocogake maneh karo manuskrip Pawookon.",
+    "Posisi arah minangka data sumber; arah 'majeng' saben wuku ora disederhanakake dadi aturan otomatis ing versi iki."
+  ]
+}

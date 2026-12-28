@@ -1,0 +1,59 @@
+{
+  "schema_version": "0.1",
+  "profile": "KERATON_KINA_MULTI_KURUP",
+  "supported_range": {
+    "min": "1633-07-08",
+    "max": "2052-08-25",
+    "approx_years": 419
+  },
+  "anchors": [
+    {
+      "gregorian": "1633-07-08",
+      "javanese": "1 Sura 1555 Alip",
+      "day_pasaran": "Jemuwah Legi",
+      "status": "OFFICIAL_HISTORICAL_ANCHOR",
+      "source": "Karaton Ngayogyakarta Hadiningrat — Kalender Jawa Sultan Agungan"
+    },
+    {
+      "gregorian": "1936-03-24",
+      "javanese": "1 Sura 1867 Alip",
+      "day_pasaran": "Selasa Pon",
+      "status": "PROJECT_MODERN_ANCHOR",
+      "source": "Djanudji, Penanggalan Jawa 120 Tahun Kurup Asapon"
+    },
+    {
+      "gregorian": "2052-08-25",
+      "javanese": "29 Besar 1986 Jimakir",
+      "status": "PROJECT_MODERN_RANGE_END",
+      "source": "Djanudji, Penanggalan Jawa 120 Tahun Kurup Asapon"
+    }
+  ],
+  "kurup": [
+    {
+      "name": "Amahgi",
+      "jawa": "1555–1626",
+      "gregorian_approx": "1633–1703",
+      "alip": "Jemuwah Legi"
+    },
+    {
+      "name": "Amiswon",
+      "jawa": "1627–1746",
+      "gregorian_approx": "1703–1819",
+      "alip": "Kemis Kliwon"
+    },
+    {
+      "name": "Aboge",
+      "jawa": "1747–1866",
+      "gregorian_approx": "1819–1936",
+      "alip": "Rebo Wage"
+    },
+    {
+      "name": "Asapon",
+      "jawa": "1867–1986",
+      "gregorian_approx": "1936–2052",
+      "alip": "Selasa Pon"
+    }
+  ],
+  "method_note": "Back-calculation uses the project's KERATON_KINA 8-year profile and drops one final day at the end of Jimakir 1626, 1746, 1866, and 1986 to model salin-kurup. This preserves the modern Asapon golden references exactly.",
+  "caution": "Secondary literature contains disagreements on exact Gregorian boundary dates for some historical kurup. Therefore historical dates are labelled HISTORICAL_MULTI_KURUP_REFERENCE, not universal consensus."
+}

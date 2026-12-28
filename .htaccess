@@ -1,0 +1,43 @@
+Options -Indexes
+DirectoryIndex index.html
+
+<IfModule mod_headers.c>
+    Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://googletagmanager.com https://google-analytics.com https://googlesyndication.com https://google.com https://googlesyndication.com https://adtrafficquality.google https://adtrafficquality.google; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://google-analytics.com https://googletagmanager.com https://googlesyndication.com https://doubleclick.net https://adtrafficquality.google; connect-src 'self' https://google-analytics.com https://google.com https://doubleclick.net https://googlesyndication.com https://adtrafficquality.google; font-src 'self' data:; manifest-src 'self'; worker-src 'self'; object-src 'none'; media-src 'none'; frame-src 'self' https://doubleclick.net https://googlesyndication.com https://google.com https://adtrafficquality.google https://adtrafficquality.google; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "DENY"
+    Header always set X-Permitted-Cross-Domain-Policies "none"
+    Header always set Cross-Origin-Opener-Policy "same-origin"
+    Header always set Cross-Origin-Resource-Policy "same-origin"
+    Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=(), serial=(), bluetooth=(), accelerometer=(), gyroscope=(), magnetometer=()"
+    Header always set Strict-Transport-Security "max-age=31536000" env=HTTPS
+</IfModule>
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteCond %{HTTP_HOST} ^www\.kalajawa\.com$ [NC]
+    RewriteRule ^ https://kalajawa.com%{REQUEST_URI} [R=301,L]
+</IfModule>
+
+<IfModule mod_headers.c>
+    <FilesMatch "\.html$">
+        Header set Cache-Control "no-cache"
+    </FilesMatch>
+
+    <FilesMatch "^service-worker\.js$">
+        Header set Cache-Control "no-cache, no-store, must-revalidate"
+    </FilesMatch>
+</IfModule>
+
+<FilesMatch "^(_headers|default\.php)$">
+    Require all denied
+</FilesMatch>
+
+<IfModule mod_headers.c>
+    <FilesMatch "^(?!service-worker\.js$).+\.(css|js|json|webmanifest)$">
+        Header set Cache-Control "no-cache"
+        Header unset Expires
+    </FilesMatch>
+</IfModule>
+
+RedirectMatch 404 /\.git

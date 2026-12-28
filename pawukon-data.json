@@ -1,0 +1,467 @@
+{
+  "schema_version": "0.1",
+  "title": "Pawukon 30 Wuku — Paket 2 tahap 1",
+  "source_primary_text": {
+    "title": "Serat Centhini Jilid VIII, bab Pawukon",
+    "section": "Kaca 33–49, Pupuh 427 Dhandhanggula",
+    "url": "https://ki-demang.com/centhini/index.php/isi-jilid-08/1492-06a-kaca-33-49"
+  },
+  "source_manuscript_under_audit": {
+    "title": "Pawookon: Javaansche kalender",
+    "year_copy": 1864,
+    "place": "Batavia",
+    "basis": "naar het handschrift van Raden Ngabehi Rongga Warsita",
+    "holder_named_on_title": "N. B. Cohen Stuart",
+    "copyist_named_on_title": "Mas Djajii Premadi II",
+    "status": "STRUCTURAL_AUDIT_IN_PROGRESS"
+  },
+  "warnings": [
+    "Metadata iki mung tahap kapisan. Ora kabeh kolom wuku kasebut kanthi eksplisit ing ringkesan Centhini.",
+    "Varian ejaan disimpen, ora dipaksa dadi siji.",
+    "Padewan, Padangon, Pancasuda, Paringkelan lan Sengkan-turunan saben dina durung diaktifake nganti tabel 210 dina diverifikasi.",
+    "Ana sawetara konflik/transkripsi beda ing teks digital; start pasaran dikunci saka siklus Pawukon lan bagean Wrêgagêmêt sing luwih rinci."
+  ],
+  "wuku": [
+    {
+      "index": 1,
+      "name": "Sinta",
+      "source_name_centini": "Sinta",
+      "start_day": "Dite/Ahad",
+      "start_pasaran": "Pahing",
+      "deity_wuku": "Yamadipati",
+      "tree": "Kendhayakan",
+      "bird": "Gagak",
+      "source_status": "CENTHINI_VERIFIED_SUMMARY",
+      "pdf_pawukon_status": "PENDING_MANUSCRIPT_TRANSCRIPTION"
+    },
+    {
+      "index": 2,
+      "name": "Landhep",
+      "source_name_centini": "Landhêp",
+      "start_day": "Dite/Ahad",
+      "start_pasaran": "Wage",
+      "deity_wuku": "Mahadewa",
+      "tree": "Kendhayakan",
+      "bird": "Nori",
+      "source_status": "CENTHINI_VERIFIED_SUMMARY",
+      "pdf_pawukon_status": "PENDING_MANUSCRIPT_TRANSCRIPTION"
+    },
+    {
+      "index": 3,
+      "name": "Wukir",
+      "source_name_centini": "Wukir",
+      "start_day": "Dite/Ahad",
+      "start_pasaran": "Legi",
+      "deity_wuku": "Mahayekti",
+      "tree": "Nagasari",
+      "bird": "Manyar",
+      "source_status": "CENTHINI_VERIFIED_SUMMARY",
+      "pdf_pawukon_status": "PENDING_MANUSCRIPT_TRANSCRIPTION"
+    },
+    {
+      "index": 4,
+      "name": "Kurantil",
+      "source_name_centini": "Kurantil",
+      "start_day": "Dite/Ahad",
+      "start_pasaran": "Pon",
+      "deity_wuku": "Bathara Langsur",
+      "tree": "Ingas",
+      "bird": "Sulindhitan",
+      "source_status": "CENTHINI_VERIFIED_SUMMARY",
+      "pdf_pawukon_status": "PENDING_MANUSCRIPT_TRANSCRIPTION"
+    },
+    {
+      "index": 5,
+      "name": "Tolu",
+      "source_name_centini": "Tolu",
+      "start_day": "Dite/Ahad",
+      "start_pasaran": "Kliwon",
+      "deity_wuku": "Sang Hyang Bayu",
+      "tree": "Trenggulun",
+      "bird": "Branjangan",
+      "source_status": "CENTHINI_VERIFIED_SUMMARY",
+      "pdf_pawukon_status": "PENDING_MANUSCRIPT_TRANSCRIPTION"
+    },
+    {
+      "index": 6,
+      "name": "Gumbreg",
+      "source_name_centini": "Gumbrêg",
+      "start_day": "Dite/Ahad",
+      "start_pasaran": "Pahing",
+      "deity_wuku": "Sang Hyang Cakra",
+      "tree": "Gurda",
+      "bird": "Ayam-alas",
+      "source_status": "CENTHINI_VERIFIED_SUMMARY",
+      "pdf_pawukon_status": "PENDING_MANUSCRIPT_TRANSCRIPTION"
+    },
+    {
+      "index": 7,
+      "name": "Warigalit",
+      "source_name_centini": "Wariga / Warigalit",
+      "start_day": "Dite/Ahad",
+      "start_pasaran": "Wage",
+      "deity_wuku": "Hyang Asmara",
+      "tree": "Sulastri",
+      "bird": "Kepodhang",
+      "source_status": "CENTHINI_VERIFIED_SUMMARY",
+      "pdf_pawukon_status": "PENDING_MANUSCRIPT_TRANSCRIPTION"
+    },
+    {
+      "index": 8,
+      "name": "Warigagung",
+      "source_name_centini": "Wriga-gung / Warigagung",
+      "start_day": "Dite/Ahad",
+      "start_pasaran": "Legi",
+      "deity_wuku": "Hyang Pancaresi",
+      "tree": "Cemara",
+      "bird": "Betet",
+      "source_status": "CENTHINI_VERIFIED_SUMMARY",
+      "pdf_pawukon_status": "PENDING_MANUSCRIPT_TRANSCRIPTION"
+    },
+    {
+      "index": 9,
+      "name": "Julungwangi",
+      "source_name_centini": "Julungwangi",
+      "start_day": "Dite/Ahad",
+      "start_pasaran": "Pon",
+      "deity_wuku": "Hyang Sambu",
+      "tree": "Cepaka",
+      "bird": "Kuthilang",
+      "source_status": "CENTHINI_VERIFIED_SUMMARY",
+      "pdf_pawukon_status": "PENDING_MANUSCRIPT_TRANSCRIPTION"
+    },
+    {
+      "index": 10,
+      "name": "Sungsang",
+      "source_name_centini": "Sungsang",
+      "start_day": "Dite/Ahad",
+      "start_pasaran": "Kliwon",
+      "deity_wuku": "Bathara Gana",
+      "tree": "Tangan",
+      "bird": "Nori",
+      "source_status": "CENTHINI_VERIFIED_SUMMARY",
+      "pdf_pawukon_status": "PENDING_MANUSCRIPT_TRANSCRIPTION"
+    },
+    {
+      "index": 11,
+      "name": "Galungan",
+      "source_name_centini": "Galungan",
+      "start_day": "Dite/Ahad",
+      "start_pasaran": "Pahing",
+      "deity_wuku": "Hyang Kamajaya",
+      "tree": "Tangan",
+      "bird": "Bidho",
+      "source_status": "CENTHINI_VERIFIED_SUMMARY",
+      "pdf_pawukon_status": "PENDING_MANUSCRIPT_TRANSCRIPTION"
+    },
+    {
+      "index": 12,
+      "name": "Kuningan",
+      "source_name_centini": "Kuningan",
+      "start_day": "Dite/Ahad",
+      "start_pasaran": "Wage",
+      "deity_wuku": "Batharendra",
+      "tree": "Jayakusuma",
+      "bird": "Urang-urangan",
+      "source_status": "CENTHINI_VERIFIED_SUMMARY",
+      "pdf_pawukon_status": "PENDING_MANUSCRIPT_TRANSCRIPTION"
+    },
+    {
+      "index": 13,
+      "name": "Langkir",
+      "source_name_centini": "Langkir",
+      "start_day": "Dite/Ahad",
+      "start_pasaran": "Legi",
+      "deity_wuku": "Bathara Kala",
+      "tree": "Ingas; teks uga nyebut cêmara",
+      "bird": "Gemak",
+      "source_status": "CENTHINI_VERIFIED_SUMMARY",
+      "pdf_pawukon_status": "PENDING_MANUSCRIPT_TRANSCRIPTION"
+    },
+    {
+      "index": 14,
+      "name": "Mandasiya",
+      "source_name_centini": "Mandhasiya",
+      "start_day": "Dite/Ahad",
+      "start_pasaran": "Pon",
+      "deity_wuku": "Brama",
+      "tree": "Asem",
+      "bird": "Pelatuk-bawang",
+      "source_status": "CENTHINI_VERIFIED_SUMMARY",
+      "pdf_pawukon_status": "PENDING_MANUSCRIPT_TRANSCRIPTION"
+    },
+    {
+      "index": 15,
+      "name": "Julungpujut",
+      "source_name_centini": "Julungpujud",
+      "start_day": "Dite/Ahad",
+      "start_pasaran": "Kliwon",
+      "deity_wuku": "Hyang Guritna",
+      "tree": "Rumbayut",
+      "bird": "Prit-bawang",
+      "source_status": "CENTHINI_VERIFIED_SUMMARY",
+      "pdf_pawukon_status": "PENDING_MANUSCRIPT_TRANSCRIPTION"
+    },
+    {
+      "index": 16,
+      "name": "Pahang",
+      "source_name_centini": "Pahang",
+      "start_day": "Dite/Ahad",
+      "start_pasaran": "Pahing",
+      "deity_wuku": "Hyang Tantra",
+      "tree": "Kendhayakan",
+      "bird": null,
+      "source_status": "CENTHINI_VERIFIED_SUMMARY",
+      "pdf_pawukon_status": "PENDING_MANUSCRIPT_TRANSCRIPTION"
+    },
+    {
+      "index": 17,
+      "name": "Kuruwelut",
+      "source_name_centini": "Kruwêlut / Kuruwêlut",
+      "start_day": "Dite/Ahad",
+      "start_pasaran": "Wage",
+      "deity_wuku": "Hyang Wisnumurti",
+      "tree": "Parijatha",
+      "bird": "Sepahan",
+      "source_status": "CENTHINI_VERIFIED_SUMMARY",
+      "pdf_pawukon_status": "PENDING_MANUSCRIPT_TRANSCRIPTION"
+    },
+    {
+      "index": 18,
+      "name": "Marakeh",
+      "source_name_centini": "Mrakèh / Marakèh",
+      "start_day": "Dite/Ahad",
+      "start_pasaran": "Legi",
+      "deity_wuku": null,
+      "tree": "Tigaron",
+      "bird": null,
+      "source_status": "CENTHINI_VERIFIED_SUMMARY",
+      "pdf_pawukon_status": "PENDING_MANUSCRIPT_TRANSCRIPTION"
+    },
+    {
+      "index": 19,
+      "name": "Tambir",
+      "source_name_centini": "Tambir",
+      "start_day": "Dite/Ahad",
+      "start_pasaran": "Pon",
+      "deity_wuku": "Hyang Siwah",
+      "tree": "Upas",
+      "bird": "Parenjak",
+      "source_status": "CENTHINI_VERIFIED_SUMMARY",
+      "pdf_pawukon_status": "PENDING_MANUSCRIPT_TRANSCRIPTION"
+    },
+    {
+      "index": 20,
+      "name": "Medangkungan",
+      "source_name_centini": "Mêdhangkungan",
+      "start_day": "Dite/Ahad",
+      "start_pasaran": "Kliwon",
+      "deity_wuku": "Hyang Basuki",
+      "tree": "Pelasa",
+      "bird": "Pelung",
+      "source_status": "CENTHINI_VERIFIED_SUMMARY",
+      "pdf_pawukon_status": "PENDING_MANUSCRIPT_TRANSCRIPTION"
+    },
+    {
+      "index": 21,
+      "name": "Maktal",
+      "source_name_centini": "Maktal",
+      "start_day": "Dite/Ahad",
+      "start_pasaran": "Pahing",
+      "deity_wuku": "Sang Hyang Cakra",
+      "tree": "Nagasari",
+      "bird": "Ayam-alas",
+      "source_status": "CENTHINI_VERIFIED_SUMMARY",
+      "pdf_pawukon_status": "PENDING_MANUSCRIPT_TRANSCRIPTION"
+    },
+    {
+      "index": 22,
+      "name": "Wuye",
+      "source_name_centini": "Wuye",
+      "start_day": "Dite/Ahad",
+      "start_pasaran": "Wage",
+      "deity_wuku": "Hyang Kuwera",
+      "tree": "Etal",
+      "bird": "Kepodhang",
+      "source_status": "CENTHINI_VERIFIED_SUMMARY",
+      "pdf_pawukon_status": "PENDING_MANUSCRIPT_TRANSCRIPTION"
+    },
+    {
+      "index": 23,
+      "name": "Manahil",
+      "source_name_centini": "Manail / Manahil",
+      "start_day": "Dite/Ahad",
+      "start_pasaran": "Legi",
+      "deity_wuku": "Citragatra",
+      "tree": "Tigaron",
+      "bird": "Sepahan",
+      "source_status": "CENTHINI_VERIFIED_SUMMARY",
+      "pdf_pawukon_status": "PENDING_MANUSCRIPT_TRANSCRIPTION"
+    },
+    {
+      "index": 24,
+      "name": "Prangbakat",
+      "source_name_centini": "Prangbakat",
+      "start_day": "Dite/Ahad",
+      "start_pasaran": "Pon",
+      "deity_wuku": "Sang Hyang Bisma",
+      "tree": "Tirisan",
+      "bird": "Urang-urangan",
+      "source_status": "CENTHINI_VERIFIED_SUMMARY",
+      "pdf_pawukon_status": "PENDING_MANUSCRIPT_TRANSCRIPTION"
+    },
+    {
+      "index": 25,
+      "name": "Bala",
+      "source_name_centini": "Bala",
+      "start_day": "Dite/Ahad",
+      "start_pasaran": "Kliwon",
+      "deity_wuku": "Bathari Durga",
+      "tree": "Cemara",
+      "bird": "Ayam-alas",
+      "source_status": "CENTHINI_VERIFIED_SUMMARY",
+      "pdf_pawukon_status": "PENDING_MANUSCRIPT_TRANSCRIPTION"
+    },
+    {
+      "index": 26,
+      "name": "Wugu",
+      "source_name_centini": "Wugu",
+      "start_day": "Dite/Ahad",
+      "start_pasaran": "Pahing",
+      "deity_wuku": "Sang Hyang Singajalma",
+      "tree": "Wuni",
+      "bird": "Kepodhang",
+      "source_status": "CENTHINI_VERIFIED_SUMMARY",
+      "pdf_pawukon_status": "PENDING_MANUSCRIPT_TRANSCRIPTION"
+    },
+    {
+      "index": 27,
+      "name": "Wayang",
+      "source_name_centini": "Wayang",
+      "start_day": "Dite/Ahad",
+      "start_pasaran": "Wage",
+      "deity_wuku": "Dewi Sri",
+      "tree": "Cepaka arum",
+      "bird": "Ayam-alas",
+      "source_status": "CENTHINI_VERIFIED_SUMMARY",
+      "pdf_pawukon_status": "PENDING_MANUSCRIPT_TRANSCRIPTION"
+    },
+    {
+      "index": 28,
+      "name": "Kulawu",
+      "source_name_centini": "Kêlawu / Kulawu",
+      "start_day": "Dite/Ahad",
+      "start_pasaran": "Legi",
+      "deity_wuku": "Hyang Saddhana",
+      "tree": "Etal",
+      "bird": "Nori",
+      "source_status": "CENTHINI_VERIFIED_SUMMARY",
+      "pdf_pawukon_status": "PENDING_MANUSCRIPT_TRANSCRIPTION"
+    },
+    {
+      "index": 29,
+      "name": "Dukut",
+      "source_name_centini": "Dhukut / Dukut",
+      "start_day": "Dite/Ahad",
+      "start_pasaran": "Pon",
+      "deity_wuku": "Hyang Sakri",
+      "tree": "Pandhan",
+      "bird": "Ayam-alas",
+      "source_status": "CENTHINI_VERIFIED_SUMMARY",
+      "pdf_pawukon_status": "PENDING_MANUSCRIPT_TRANSCRIPTION"
+    },
+    {
+      "index": 30,
+      "name": "Watugunung",
+      "source_name_centini": "Watugunung / Sela-ardi",
+      "start_day": "Dite/Ahad",
+      "start_pasaran": "Kliwon",
+      "deity_wuku": "Hyang Antaboga lan Nagagini",
+      "tree": "Wijayakusuma",
+      "bird": "Gogik",
+      "source_status": "CENTHINI_VERIFIED_SUMMARY",
+      "pdf_pawukon_status": "PENDING_MANUSCRIPT_TRANSCRIPTION"
+    }
+  ],
+  "systems_defined_in_centini": {
+    "padewan": [
+      {
+        "name": "Sri",
+        "meaning": "rejeki"
+      },
+      {
+        "name": "Endra",
+        "meaning": "samar"
+      },
+      {
+        "name": "Guru",
+        "meaning": "karep"
+      },
+      {
+        "name": "Yama",
+        "meaning": "singlu / loroning atunggal"
+      },
+      {
+        "name": "Lodra",
+        "meaning": "getih"
+      },
+      {
+        "name": "Brama",
+        "meaning": "geni"
+      },
+      {
+        "name": "Kala",
+        "meaning": "murka"
+      },
+      {
+        "name": "Uma",
+        "meaning": "pawestri"
+      }
+    ],
+    "padangon": [
+      {
+        "name": "Dangu",
+        "meaning": "watu"
+      },
+      {
+        "name": "Jagur",
+        "meaning": "macan"
+      },
+      {
+        "name": "Gigis",
+        "meaning": "bumi"
+      },
+      {
+        "name": "Kerangan",
+        "meaning": "surya"
+      },
+      {
+        "name": "Nohan",
+        "meaning": "rembulan"
+      },
+      {
+        "name": "Wogan",
+        "meaning": "uler"
+      },
+      {
+        "name": "Tulus",
+        "meaning": "banyu"
+      },
+      {
+        "name": "Wurung",
+        "meaning": "geni"
+      },
+      {
+        "name": "Dadi",
+        "meaning": "kayu"
+      }
+    ],
+    "sengkan_turunan": [
+      "Srigati",
+      "Sapi-gumarang",
+      "Celeng-tembalung",
+      "Kuthila-pas",
+      "Asu-ajag"
+    ]
+  }
+}

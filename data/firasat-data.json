@@ -1,0 +1,959 @@
+{
+  "schema_version": "0.1",
+  "module_version": "1.0 RC11",
+  "disclaimer": "Modul iki dokumentasi kawruh tradisional saka naskah/serat. Ora kanggo netepake watak wong sacara ilmiah lan ora nggawe klasifikasi saka foto.",
+  "weton": {
+    "title": "Firasat Weton — Serat Centhini Jilid III",
+    "source_id": "CENTHINI_III_WIRASAT_PAWESTRI",
+    "scope": "35 kombinasi weton (7 dina × 5 pasaran) kanggo wirasat pawestri.",
+    "source": {
+      "work": "Serat Centhini",
+      "volume": "Jilid III",
+      "pages": "297–306",
+      "sections": [
+        "Pupuh 246 Kinanthi",
+        "Pupuh 247 Mijil",
+        "Pupuh 248 Sinom"
+      ],
+      "url_intro": "https://ki-demang.com/centhini/index.php/isi-jilid-03/1337-37-kaca-297-299",
+      "url_table": "https://ki-demang.com/centhini/index.php/isi-jilid-03/1338-38-kaca-300-306"
+    },
+    "entries": [
+      {
+        "dina": "Jemuwah",
+        "pasaran": "Pon",
+        "kaca": "300",
+        "pupuh": "Kinanthi 246",
+        "pada": "5",
+        "ringkesan": "Tan sabar, kaku budine, wani marang wong tuwa, lan ora digambarake gampang kasugihan.",
+        "cathetan": "Ringkesan cedhak teks; dudu penilaian ilmiah.",
+        "source_spelling": "Jumuwah"
+      },
+      {
+        "dina": "Jemuwah",
+        "pasaran": "Wage",
+        "kaca": "300",
+        "pupuh": "Kinanthi 246",
+        "pada": "6–7",
+        "ringkesan": "Yen becik bisa luwih utama, yen ala bisa ngluwihi ala; pikirane ora ajeg, ana istilah panggawe ngiwa, larang siwi, nanging kadhang sinungan donya.",
+        "cathetan": "Ngiwa ditegesi warna-warna ing panutup; larang siwi konteksé arang utawa angel anak.",
+        "source_spelling": "Jumuwah"
+      },
+      {
+        "dina": "Jemuwah",
+        "pasaran": "Kliwon",
+        "kaca": "300",
+        "pupuh": "Kinanthi 246",
+        "pada": "8–9",
+        "ringkesan": "Dianggep pantes kanggo rabi, pikirane lumrah, asring bekti marang wong tuwa, rada wani marang wong lanang, lan bisa sugih; uga manut pitutur mertua lan kuwat sesirih.",
+        "cathetan": "Teks uga nyebut padone ambuntut-arit.",
+        "source_spelling": "Jumuwah"
+      },
+      {
+        "dina": "Jemuwah",
+        "pasaran": "Legi",
+        "kaca": "300",
+        "pupuh": "Kinanthi 246",
+        "pada": "10–11",
+        "ringkesan": "Pikirane ora antêpan; teks prédhiksi perkawinan kaping pindho utawa pegaté bebrayan amarga pati; watak bisa banget ala utawa banget becik.",
+        "cathetan": "Ramalan tradisional sumber, dudu fakta empiris.",
+        "source_spelling": "Jumuwah"
+      },
+      {
+        "dina": "Jemuwah",
+        "pasaran": "Pahing",
+        "kaca": "301",
+        "pupuh": "Kinanthi 246",
+        "pada": "12–13",
+        "ringkesan": "Ana istilah imul lan ngaruwit; katon becik ing njaba nanging ora tansah prasaja; teks ngendika arang sing mlêmpêng lan tetep nyandhingake karo takdir lan jodho.",
+        "cathetan": "Imul dipertahanke amarga teges modern persisé perlu kajian leksikal.",
+        "source_spelling": "Jumuwah"
+      },
+      {
+        "dina": "Setu",
+        "pasaran": "Pon",
+        "kaca": "301",
+        "pupuh": "Kinanthi 246",
+        "pada": "14–15",
+        "ringkesan": "Watake kaya sudagar: rembugan diitung bathine, disenengi priya, padudon bisa dawa; ing batin akeh pikiran lan marang kakung digambarake wani.",
+        "cathetan": "Ana istilah sumber bab sikap marang bapa-biyung sing ora dipermodernake kanthi bebas."
+      },
+      {
+        "dina": "Setu",
+        "pasaran": "Wage",
+        "kaca": "301",
+        "pupuh": "Kinanthi 246",
+        "pada": "16",
+        "ringkesan": "Sok lêpas budi, rada wedi marang sihing priya, nyingkiri tumindak ala; sandhungane kerep susah lan petengan ati.",
+        "cathetan": null
+      },
+      {
+        "dina": "Setu",
+        "pasaran": "Kliwon",
+        "kaca": "301",
+        "pupuh": "Kinanthi 246",
+        "pada": "17",
+        "ringkesan": "Lumuhan ing maneka pakaryan, ora prasaja ing panampa, ora wedi marang lakine, lan diarani rada jail utawa ambesiwit.",
+        "cathetan": "Ambesiwit dipertahanke minangka istilah sumber."
+      },
+      {
+        "dina": "Setu",
+        "pasaran": "Legi",
+        "kaca": "301",
+        "pupuh": "Kinanthi 246",
+        "pada": "18",
+        "ringkesan": "Kakonatèn lan bengis; teks nyebut rijekine mintir, nanging uga sandhungan larang siwi.",
+        "cathetan": "Rijeki mintir minangka gambaran rejeki terus mili; larang siwi konteksé arang utawa angel anak."
+      },
+      {
+        "dina": "Setu",
+        "pasaran": "Pahing",
+        "kaca": "301–302",
+        "pupuh": "Kinanthi 246",
+        "pada": "19–21",
+        "ringkesan": "Yen becik diarani luwih utama lan seneng ngelmu; nanging uga lumuhan, seneng padu, ora sabar lan bengis, wani marang laki; teks prédhiksi nikah kaping pindho utawa katelu, utawa pegaté bebrayan amarga pati.",
+        "cathetan": "Sumber dhewe nyandhingake asil iki karo takdir."
+      },
+      {
+        "dina": "Ahad",
+        "pasaran": "Pahing",
+        "kaca": "302",
+        "pupuh": "Kinanthi 246",
+        "pada": "22–24",
+        "ringkesan": "Kakonatèn, padudon ambuntut-arit, kepengin nampa nanging ora gampang menehi, ora seneng kelangan; nanging teks nyebut rijeki mintir lan drajat bisa dhuwur.",
+        "cathetan": "Ana unsur mitologis nahase Hyang Odipati."
+      },
+      {
+        "dina": "Ahad",
+        "pasaran": "Pon",
+        "kaca": "302",
+        "pupuh": "Kinanthi 246",
+        "pada": "25–26",
+        "ringkesan": "Bengis lan kaku ati, nanging bekti marang laki, satiti, lan bisa momong sudara; teks nyebut watake becik nanging cenderung mlarat utawa begjane sathithik.",
+        "cathetan": null
+      },
+      {
+        "dina": "Ahad",
+        "pasaran": "Wage",
+        "kaca": "302",
+        "pupuh": "Kinanthi 246",
+        "pada": "27",
+        "ringkesan": "Resikan ing pakaryan, nyingkiri karya ala, bekti marang laki; teks nyebut begjane sathithik.",
+        "cathetan": "Ana larik bab dedana sing teges rincihe perlu kajian filologis."
+      },
+      {
+        "dina": "Ahad",
+        "pasaran": "Kliwon",
+        "kaca": "302",
+        "pupuh": "Kinanthi 246",
+        "pada": "28",
+        "ringkesan": "Lumuhan ing pakaryan, drengki lan imul, kaku budi, seneng panggawe ngiwa, lan begjane sathithik.",
+        "cathetan": "Ngiwa ora kena langsung dipadakake mung karo zina."
+      },
+      {
+        "dina": "Ahad",
+        "pasaran": "Legi",
+        "kaca": "302",
+        "pupuh": "Kinanthi 246",
+        "pada": "29",
+        "ringkesan": "Sok lêpas budi, manteb nanging lumuhan; teks nggambarake begja gedhe lan bisa ngunggahake drajate laki, kanthi candran perkawinan maneh.",
+        "cathetan": null
+      },
+      {
+        "dina": "Senen",
+        "pasaran": "Pon",
+        "kaca": "302–303",
+        "pupuh": "Mijil 247",
+        "pada": "1–2",
+        "ringkesan": "Teks prédhiksi perkawinan kaping pindho; wiwitane disebut becik nanging banjur bisa dadi ala. Ing pada sabanjure watak lanang-wadon disebut bisa padha sawise suwe.",
+        "cathetan": "Framing sumber utamane wirasat pawestri."
+      },
+      {
+        "dina": "Senen",
+        "pasaran": "Wage",
+        "kaca": "303",
+        "pupuh": "Mijil 247",
+        "pada": "3",
+        "ringkesan": "Begjane sathithik, bisa momong wong tuwa, rada bekti marang laki, nanging sandhungane rada seneng padu.",
+        "cathetan": "Lantap dhoso ora dipaksa diterjemahake tanpa verifikasi leksikal."
+      },
+      {
+        "dina": "Senen",
+        "pasaran": "Kliwon",
+        "kaca": "303",
+        "pupuh": "Mijil 247",
+        "pada": "4",
+        "ringkesan": "Jembar budi, seneng mangan, ana sifat drêmba utawa imul, rada kabluk lan ambesiwit; kawirangan disebut mintir lan wedi marang kakung.",
+        "cathetan": "Sawetara istilah dipertahanke amarga nuansa arkais."
+      },
+      {
+        "dina": "Senen",
+        "pasaran": "Legi",
+        "kaca": "303",
+        "pupuh": "Mijil 247",
+        "pada": "5–6",
+        "ringkesan": "Lemes nanging bisa lantap, brangasan lan kuwat budine, ora seneng kumpul, kepengin ngungkuli; marang wong tuwa lan laki ana pola wedi utawa tegas gumantung kahanan. Begja sathithik nanging digambarake tunggak-semi.",
+        "cathetan": "Tunggak-semi minangka pepindhan tuwuh maneh sawise surut."
+      },
+      {
+        "dina": "Senen",
+        "pasaran": "Pahing",
+        "kaca": "303",
+        "pupuh": "Mijil 247",
+        "pada": "7",
+        "ringkesan": "Padudone angganthol, lemes-luwes, sugihan watake lan keringan; nanging kerep petengan kalbu.",
+        "cathetan": null
+      },
+      {
+        "dina": "Selasa",
+        "pasaran": "Pon",
+        "kaca": "303",
+        "pupuh": "Mijil 247",
+        "pada": "8–9",
+        "ringkesan": "Rada bekti marang laki, sandhungane mintir, pikirane becik lan miturut pakon; teks uga nyebut yen kakung bisa wedi marang estri, begjane gedhe nanging sandhungan ora tutug.",
+        "cathetan": "Sumber ing bagean iki kadang nglintasi pawestri menyang gambaran kakung."
+      },
+      {
+        "dina": "Selasa",
+        "pasaran": "Wage",
+        "kaca": "303",
+        "pupuh": "Mijil 247",
+        "pada": "10–12",
+        "ringkesan": "Antuk sihing wong lan akeh sing kepencut nalika ngrungokake omonge; ana pepindhan woh wuni. Lantap lan bengis, begjane sathithik, lan ana istilah ngiwa.",
+        "cathetan": "Teks uga nyebut padudon kêndho ing pungkur."
+      },
+      {
+        "dina": "Selasa",
+        "pasaran": "Kliwon",
+        "kaca": "303–304",
+        "pupuh": "Mijil 247",
+        "pada": "13–14",
+        "ringkesan": "Kadhang larang siwi; teks prédhiksi nikah kaping pindho utawa pegaté bebrayan amarga pati. Patrape sareh, yen duwe karep banget adreng; bekti marang laki lan wong tuwa, wasis micara, lan sregep nyambut gawe.",
+        "cathetan": null
+      },
+      {
+        "dina": "Selasa",
+        "pasaran": "Legi",
+        "kaca": "304",
+        "pupuh": "Mijil 247",
+        "pada": "15",
+        "ringkesan": "Pikirane dipadhakake karo botoh, nanging budine jembar; brangasan, kawirangan mintir, begjane sathithik, lan lumrah marang sedulur.",
+        "cathetan": null
+      },
+      {
+        "dina": "Selasa",
+        "pasaran": "Pahing",
+        "kaca": "304",
+        "pupuh": "Mijil 247",
+        "pada": "16",
+        "ringkesan": "Bengis, bisa sugih, katon blaba nanging ing njero cethil, kawirangan mintir, lan rada seneng padu.",
+        "cathetan": null
+      },
+      {
+        "dina": "Rebo",
+        "pasaran": "Pon",
+        "kaca": "304",
+        "pupuh": "Mijil 247",
+        "pada": "17–18",
+        "ringkesan": "Kerep petengan ati; meneng nanging yen muni digambarake kaya gludhug. Ana sandhungan larang siwi, rijeki mintir, padudon ambuntut-arit, lan kurang cedhak marang sedulur.",
+        "cathetan": null
+      },
+      {
+        "dina": "Rebo",
+        "pasaran": "Wage",
+        "kaca": "304",
+        "pupuh": "Mijil 247",
+        "pada": "19",
+        "ringkesan": "Watake becik nanging teks prédhiksi laki pindho; keringan karo sapadha-padha, rada sembrana nanging rada bekti marang laki, lila marang bandha, lan cangkem karut.",
+        "cathetan": "Cangkem karut dipertahanke minangka istilah sumber."
+      },
+      {
+        "dina": "Rebo",
+        "pasaran": "Kliwon",
+        "kaca": "304",
+        "pupuh": "Mijil 247",
+        "pada": "20",
+        "ringkesan": "Padudon ambuntut-arit; doyan mangan, ana sifat drêmba utawa imul, lantap lan bengis, kawirangan mintir, sarta lumuh ing pakaryan.",
+        "cathetan": null
+      },
+      {
+        "dina": "Rebo",
+        "pasaran": "Legi",
+        "kaca": "304",
+        "pupuh": "Sinom 248",
+        "pada": "1",
+        "ringkesan": "Kakonatèn, gampang nombok wirang, pikirane gêdhag-gêdhig, kuwat tumindak, lan ora gampang diapah-apah; teks nutup yen becik bisa becik banget lan yen ala bisa ala banget.",
+        "cathetan": null
+      },
+      {
+        "dina": "Rebo",
+        "pasaran": "Pahing",
+        "kaca": "304",
+        "pupuh": "Sinom 248",
+        "pada": "2",
+        "ringkesan": "Padudon lumaku dawa, wani lan ora wedi rai, lakune akeh ngiwa, lumuhan ing pakaryan, drengki marang sedulur, isinan lan sugih kelir.",
+        "cathetan": "Ngiwa dijaga minangka istilah sumber kanthi makna majemuk."
+      },
+      {
+        "dina": "Kemis",
+        "pasaran": "Pon",
+        "kaca": "304–305",
+        "pupuh": "Sinom 248",
+        "pada": "3",
+        "ringkesan": "Teks menehi penilaian ala: lumuhan ing pakaryan, drengki marang sedulur, ora cocok kanggo laki, ana gambaran jinurung marang ngeblis, imul, ora prasaja, lan seneng ngiwa; bisa sugih nanging ora awet.",
+        "cathetan": "Kudu ditampilake minangka tradhisi teks, dudu fakta utawa diagnosis."
+      },
+      {
+        "dina": "Kemis",
+        "pasaran": "Wage",
+        "kaca": "305",
+        "pupuh": "Sinom 248",
+        "pada": "4",
+        "ringkesan": "Kadhang digambarake laki pindho. Teks nyebut yen tetep siji bebrayan bisa luwih becik; perkawinan kaping pindho digambarake nggawa rusak, dene bebrayan pisanan sing lestari dadi becik.",
+        "cathetan": null
+      },
+      {
+        "dina": "Kemis",
+        "pasaran": "Kliwon",
+        "kaca": "305",
+        "pupuh": "Sinom 248",
+        "pada": "5–6",
+        "ringkesan": "Wiwitane disebut ala, nanging bisa blaba lan isinan. Cenderung meneng utawa ngalah nalika diujar bola-bali, nanging yen wis nanggapi diarani angel diapah-apah.",
+        "cathetan": null
+      },
+      {
+        "dina": "Kemis",
+        "pasaran": "Legi",
+        "kaca": "305",
+        "pupuh": "Sinom 248",
+        "pada": "7",
+        "ringkesan": "Cepet bisa yen wis weruh, seneng marang ngelmu, nanging uga digambarake gedhe karep lan melike, ngaruwil, lan lakune akeh ngiwa.",
+        "cathetan": null
+      },
+      {
+        "dina": "Kemis",
+        "pasaran": "Pahing",
+        "kaca": "305",
+        "pupuh": "Sinom 248",
+        "pada": "8",
+        "ringkesan": "Drengki lan imul tanpa prenah, pinter, kadhang larang siwi, nanging bekti marang laki; bisa tahan ngelih, nanging teks uga nyebut ora duwe pakaryan lan gelem nglakoni kang nistha.",
+        "cathetan": "Pernyataan iki minangka gambaran tradisional sumber."
+      }
+    ],
+    "canonical_day_label": "Jemuwah",
+    "source_spelling_note": "Sumber/transkripsi nggunakake “Jumuwah”; runtime aplikasi nggunakake bentuk canonical “Jemuwah” supaya konsisten karo core kalender. Ejaan sumber disimpen ing source_spelling kanggo entri Jemuwah."
+  },
+  "sarira": {
+    "title": "Firasat Sarira — KPSMKW",
+    "source_id": "KPSMKW_VERIFIED_SAMPLES",
+    "note": "Mung entri sing wis ana rujukan pupuh/bait/kaca sing ditampilake ing RC7.",
+    "entries": [
+      {
+        "kategori": "Kepala",
+        "ciri": "besar",
+        "makna": "eling marang pakaryan",
+        "ref": "Pupuh 3 Pangkur bait 6, kaca naskah 15",
+        "verification_status": "SOURCE_VERIFIED"
+      },
+      {
+        "kategori": "Kepala",
+        "ciri": "kecil",
+        "makna": "budi cekak / pikir cekak",
+        "ref": "Pupuh 3 Pangkur bait 6, kaca naskah 15",
+        "verification_status": "SOURCE_VERIFIED"
+      },
+      {
+        "kategori": "Kepala",
+        "ciri": "sedang",
+        "makna": "wicaksana ing budi",
+        "ref": "Pupuh 3 Pangkur bait 6, kaca naskah 15",
+        "verification_status": "SOURCE_VERIFIED"
+      },
+      {
+        "kategori": "Rambut",
+        "ciri": "akas/kasar",
+        "makna": "wani",
+        "ref": "Pupuh 3 Pangkur bait 7, kaca naskah 15",
+        "verification_status": "SOURCE_VERIFIED"
+      },
+      {
+        "kategori": "Bulu",
+        "ciri": "lembut di belakang pundak",
+        "makna": "tuhu janji; ora ala budine",
+        "ref": "Pupuh 3 Pangkur bait 10, kaca naskah 15",
+        "verification_status": "SOURCE_VERIFIED"
+      },
+      {
+        "kategori": "Alis",
+        "ciri": "halus",
+        "makna": "rahayu, akeh sing asih, ora gawe kuciwa",
+        "ref": "Pupuh 3 Pangkur bait 14, kaca naskah 16",
+        "verification_status": "SOURCE_VERIFIED"
+      },
+      {
+        "kategori": "Kuping",
+        "ciri": "kecil",
+        "makna": "akeh salahe lan drengki",
+        "ref": "Pupuh 3 Pangkur bait 16, kaca naskah 16",
+        "verification_status": "SOURCE_VERIFIED"
+      },
+      {
+        "kategori": "Kuping",
+        "ciri": "sedang",
+        "makna": "budi luhur; ora gawe kuciwa",
+        "ref": "Pupuh 3 Pangkur bait 16, kaca naskah 17",
+        "verification_status": "SOURCE_VERIFIED"
+      },
+      {
+        "kategori": "Mata",
+        "ciri": "jarang berkedip",
+        "makna": "wicara dijaga; kebecikan",
+        "ref": "Pupuh 3 Pangkur bait 19, kaca naskah 17",
+        "verification_status": "SOURCE_VERIFIED"
+      },
+      {
+        "kategori": "Mata",
+        "ciri": "sangat hitam",
+        "makna": "akeh wiweka / waspada",
+        "ref": "Pupuh 3 Pangkur bait 20, kaca naskah 17",
+        "verification_status": "SOURCE_VERIFIED"
+      },
+      {
+        "kategori": "Hidung",
+        "ciri": "sedang",
+        "makna": "becik ing pakaryan",
+        "ref": "Pupuh 3 Pangkur bait 37, kaca naskah 20",
+        "verification_status": "SOURCE_VERIFIED"
+      },
+      {
+        "kategori": "Bibir",
+        "ciri": "sempit",
+        "makna": "jajerih / penakut",
+        "ref": "Pupuh 3 Pangkur bait 37, kaca naskah 20",
+        "verification_status": "SOURCE_VERIFIED"
+      },
+      {
+        "kategori": "Gigi",
+        "ciri": "sedang lan rata",
+        "makna": "berakal; akale kanggo perkara bener",
+        "ref": "Pupuh 3 Pangkur bait 40, kaca naskah 21",
+        "verification_status": "SOURCE_VERIFIED"
+      },
+      {
+        "kategori": "Dagu",
+        "ciri": "lancip",
+        "makna": "kurang budi lan drengki",
+        "ref": "Pupuh 3 Pangkur bait 40, kaca naskah 21",
+        "verification_status": "SOURCE_VERIFIED"
+      },
+      {
+        "kategori": "Suara",
+        "ciri": "sedang",
+        "makna": "ora takabur / andhap asor",
+        "ref": "Pupuh 3 Pangkur bait 42, kaca naskah 21",
+        "verification_status": "SOURCE_VERIFIED"
+      },
+      {
+        "kategori": "Bahu",
+        "ciri": "tegap",
+        "makna": "sopan lan seneng tetulung",
+        "ref": "Pupuh 3 Pangkur bait 49, kaca naskah 22–23",
+        "verification_status": "SOURCE_VERIFIED"
+      },
+      {
+        "kategori": "Dada",
+        "ciri": "sedang",
+        "makna": "budi wicaksana",
+        "ref": "Pupuh 3 Pangkur bait 51, kaca naskah 23",
+        "verification_status": "SOURCE_VERIFIED"
+      },
+      {
+        "kategori": "Perut",
+        "ciri": "sedang",
+        "makna": "patitis ing pakarti / tumindak kanthi petungan",
+        "ref": "Pupuh 3 Pangkur bait 51, kaca naskah 23",
+        "verification_status": "SOURCE_VERIFIED"
+      }
+    ]
+  },
+  "katuranggan_wanita": {
+    "title": "Katuranggan Wanita — Padanan Lintas-Sumber",
+    "source_id": "KPSMKW_UGERING_CROSS_SOURCE",
+    "note": "RC7 mung nampilake profil kanthi status KUWAT/KUWAT_VARIAN. Iki padanan sumber, dudu identitas mutlak utawa diagnosis watak.",
+    "entries": [
+      {
+        "code": "a",
+        "profile": "Kulit ireng, rambut alus, badan gedhe",
+        "name": "Koncang Lepasan",
+        "status": "KUWAT",
+        "reason": "Cocog inti: kulit ireng + badan gedhe + rambut alus.",
+        "sources": [
+          "KPSMKW",
+          "Ugêring Palakrama 1927"
+        ]
+      },
+      {
+        "code": "b",
+        "profile": "Kulit kuning, badan cilik, rambut alus, payudara gedhe",
+        "name": "Raseksi Durga",
+        "status": "KUWAT",
+        "reason": "Cocog langsung karo ciri Ugêring Palakrama.",
+        "sources": [
+          "KPSMKW",
+          "Ugêring Palakrama 1927"
+        ]
+      },
+      {
+        "code": "c",
+        "profile": "Kulit kuning, rambut kemerahan nganti pucuk, kuping ana tahi lalat",
+        "name": "Tarabas",
+        "status": "KUWAT",
+        "reason": "Ciri abang nganti pucuk + andheng-andheng ing kuping khas banget.",
+        "sources": [
+          "KPSMKW",
+          "Ugêring Palakrama 1927"
+        ]
+      },
+      {
+        "code": "g",
+        "profile": "Kulit/rai ireng, sikil lan driji cilik, rambut alus",
+        "name": "Mutyara",
+        "status": "KUWAT",
+        "reason": "Cocog langsung: cemeng + rema lemes + suku/dariji alit.",
+        "sources": [
+          "KPSMKW",
+          "Ugêring Palakrama 1927"
+        ]
+      },
+      {
+        "code": "h",
+        "profile": "Badan cilik, kemerahan, rambut dawa, pasuryan/badan semu ijo",
+        "name": "Padmanagara",
+        "status": "KUWAT_VARIAN",
+        "reason": "Ugêring: kulit abang, badan cilik, rambut dawa ireng. Bundle inti padha; unsur semu ijo minangka varian KPSMKW.",
+        "sources": [
+          "KPSMKW",
+          "Ugêring Palakrama 1927"
+        ]
+      },
+      {
+        "code": "i",
+        "profile": "Kulit kuning, rambut dawa rada abang ing pucuk",
+        "name": "Durga Ngerik",
+        "status": "KUWAT",
+        "reason": "Cocog: kulit kuning + rambut dawa akas/abang ing pucuk.",
+        "sources": [
+          "KPSMKW",
+          "Ugêring Palakrama 1927"
+        ]
+      },
+      {
+        "code": "k",
+        "profile": "Kuning, katon enom, mata berbinar, wicara alus, rai manis",
+        "name": "Madu Guntur",
+        "status": "KUWAT",
+        "reason": "Cedhak karo kulit kuning, sorot liyep/lindri, wicara alus, lan gambaran becik.",
+        "sources": [
+          "KPSMKW",
+          "Ugêring Palakrama 1927"
+        ]
+      },
+      {
+        "code": "n",
+        "profile": "Kulit kuning, rai rada galak, tatapan tajam",
+        "name": "Guntur Madu",
+        "status": "KUWAT",
+        "reason": "Cocog langsung: kuning + galak ulat + tingal anjait.",
+        "sources": [
+          "KPSMKW",
+          "Ugêring Palakrama 1927"
+        ]
+      },
+      {
+        "code": "o",
+        "profile": "Badan kemerahan, rai manis semu ijo",
+        "name": "Gedhah Seta",
+        "status": "KUWAT",
+        "reason": "Cocog langsung: bangbang awak + pasuryan semu ijo + polatan manis.",
+        "sources": [
+          "KPSMKW",
+          "Ugêring Palakrama 1927"
+        ]
+      },
+      {
+        "code": "p",
+        "profile": "Lencir-kuning semu ijo, lumaku kaya macan luwe",
+        "name": "Ngembat Lawung",
+        "status": "KUWAT",
+        "reason": "Cocog khas lan langsung.",
+        "sources": [
+          "KPSMKW",
+          "Ugêring Palakrama 1927"
+        ]
+      },
+      {
+        "code": "q",
+        "profile": "Gulu rada dawa/manglung, sikil cilik-merit",
+        "name": "Menjangan Ketawan",
+        "status": "KUWAT",
+        "reason": "Cocog khas: jangga manglung + suku merit.",
+        "sources": [
+          "KPSMKW",
+          "Ugêring Palakrama 1927"
+        ]
+      },
+      {
+        "code": "r",
+        "profile": "Cilik-pendek, rai sumringah",
+        "name": "Mrica Pecah",
+        "status": "KUWAT",
+        "reason": "Cocog langsung: dedeg andhap alit + polatan sumringah.",
+        "sources": [
+          "KPSMKW",
+          "Ugêring Palakrama 1927"
+        ]
+      },
+      {
+        "code": "s",
+        "profile": "Pundhak amba/rata, sikil cilik-merit",
+        "name": "Tasik Madu",
+        "status": "KUWAT",
+        "reason": "Cocog langsung: pundhak andhetheng + suku alit merit.",
+        "sources": [
+          "KPSMKW",
+          "Ugêring Palakrama 1927"
+        ]
+      },
+      {
+        "code": "t",
+        "profile": "Dhuwur, tatapan tajam, wicara/gerak gandhes",
+        "name": "Pandam Kanginan",
+        "status": "KUWAT",
+        "reason": "Cocog langsung: dedeg inggil + tingal anjait + wicara gandhes.",
+        "sources": [
+          "KPSMKW",
+          "Ugêring Palakrama 1927"
+        ]
+      },
+      {
+        "code": "v",
+        "profile": "Kulit kuning kaya bengle keris, mata tajam, wicara sareh, rambut brintik",
+        "name": "Wulan Andhadhari",
+        "status": "KUWAT",
+        "reason": "Cocog ciri khas Ugêring Palakrama.",
+        "sources": [
+          "KPSMKW",
+          "Ugêring Palakrama 1927"
+        ]
+      },
+      {
+        "code": "x",
+        "profile": "Badan cilik, pasuryan/badan semu biru, sinom/rambut nglumpuk",
+        "name": "Surya Surup",
+        "status": "KUWAT",
+        "reason": "Cocog: abrit/semu biru + sinom ngarempel + sarira alit.",
+        "sources": [
+          "KPSMKW",
+          "Ugêring Palakrama 1927"
+        ]
+      },
+      {
+        "code": "y",
+        "profile": "Ireng-manis, rambut alus berombak, polatan kaya ngantuk",
+        "name": "Lintang Karahinan",
+        "status": "KUWAT",
+        "reason": "Cocog langsung.",
+        "sources": [
+          "KPSMKW",
+          "Ugêring Palakrama 1927"
+        ]
+      },
+      {
+        "code": "z",
+        "profile": "Kulit alus, rambut ireng pekat, pinggang/weteng cilik, rai rada kaku",
+        "name": "Menyan Cinandhi",
+        "status": "KUWAT",
+        "reason": "Cocog: kulit alus + rambut atap cemeng + pasuryan kumetep + bangkekan alit.",
+        "sources": [
+          "KPSMKW",
+          "Ugêring Palakrama 1927"
+        ]
+      },
+      {
+        "code": "aa",
+        "profile": "Tata krama becik, kulit ireng-manis, rambut alus, badan gedhe",
+        "name": "Koncang Lepasan",
+        "status": "KUWAT_VARIAN",
+        "reason": "Ugêring: kulit ireng, badan gedhe, rambut alus. Ciri fisik inti pas; tambahan tata krama minangka varian deskriptif.",
+        "sources": [
+          "KPSMKW",
+          "Ugêring Palakrama 1927"
+        ]
+      },
+      {
+        "code": "bb",
+        "profile": "Kulit ireng, badan dhuwur-gedhe, sikil rada cendhak",
+        "name": "Kunci Kancana",
+        "status": "KUWAT",
+        "reason": "Cocog langsung: cemeng + ageng panjang + suku radi celak.",
+        "sources": [
+          "KPSMKW",
+          "Ugêring Palakrama 1927"
+        ]
+      },
+      {
+        "code": "cc",
+        "profile": "Kulit kuning, rambut alus, payudara gedhe",
+        "name": "Raseksi Durga",
+        "status": "KUWAT_DUPLIKAT",
+        "reason": "Cocog inti karo profil b lan Ugêring.",
+        "sources": [
+          "KPSMKW",
+          "Ugêring Palakrama 1927"
+        ]
+      },
+      {
+        "code": "dd",
+        "profile": "Kulit kuning, rambut kemerahan nganti pucuk, kuping ana tahi lalat; payudara gedhe",
+        "name": "Tarabas",
+        "status": "KUWAT_VARIAN",
+        "reason": "Ugêring: kulit kuning, rambut abang nganti pucuk, kuping ana andheng-andheng. Tiga ciri khas pas banget; payudara gedhe minangka tambahan KPSMKW.",
+        "sources": [
+          "KPSMKW",
+          "Ugêring Palakrama 1927"
+        ]
+      },
+      {
+        "code": "ee",
+        "profile": "Kulit putih, akeh guneman, rambut dawa/lurus",
+        "name": "Kusumastuti",
+        "status": "KUWAT",
+        "reason": "Kulit putih + sugih wicara cocok; tekstur rambut dadi varian.",
+        "sources": [
+          "KPSMKW",
+          "Ugêring Palakrama 1927"
+        ]
+      },
+      {
+        "code": "ff",
+        "profile": "Badan dhuwur-kurus/langsing, sikil dawa",
+        "name": "Durga Mangsah",
+        "status": "KUWAT",
+        "reason": "Cocog karo sarira kepara panjang + suku panjang.",
+        "sources": [
+          "KPSMKW",
+          "Ugêring Palakrama 1927"
+        ]
+      },
+      {
+        "code": "gg",
+        "profile": "Rambut ireng alus, badan dawa/dhuwur, sikil cilik",
+        "name": "Sri Tumurun",
+        "status": "KUWAT",
+        "reason": "Cocog inti karo Sri Tumurun.",
+        "sources": [
+          "KPSMKW",
+          "Ugêring Palakrama 1927"
+        ]
+      },
+      {
+        "code": "hh",
+        "profile": "Kulit kuning, rambut dawa, sikil cilik",
+        "name": "Retna Kencana",
+        "status": "KUWAT",
+        "reason": "Cocog inti; tekstur rambut perlu audit maneh.",
+        "sources": [
+          "KPSMKW",
+          "Ugêring Palakrama 1927"
+        ]
+      },
+      {
+        "code": "ii",
+        "profile": "Gulu dawa, badan/pasuryan kemerahan",
+        "name": "Durga Sora",
+        "status": "KUWAT",
+        "reason": "Cocog khas: pasuryan lonjong abrit + jangga panjang.",
+        "sources": [
+          "KPSMKW",
+          "Ugêring Palakrama 1927"
+        ]
+      }
+    ]
+  },
+  "candrarini": {
+    "title": "Pirasat Kajawèn / Prototipe Wayang — Serat Candrarini",
+    "source_id": "CANDRARINI_FIVE_PROTOTYPES",
+    "note": "Candrarini diperlakukan minangka serat wulang/prototipe wayang, dudu tabel rupa → watak deterministik.",
+    "entries": [
+      {
+        "name": "Wara Sumbadra",
+        "pupuh": "Sinom",
+        "bait_range": "5–8",
+        "origin": "Mandura; putri Sri Basudewa",
+        "physical_from_text": [
+          "warna/pasuryan nyenengake ati",
+          "mripat sumèh lan lindri",
+          "dedeg respati",
+          "kulit kuning wênês"
+        ],
+        "character_from_text": [
+          "pasaja lan tangguh",
+          "arang ngandika; wicara lirih lan ora seneng wicara sengit",
+          "amot/mêngku aksama — gampang ngapura",
+          "setya marang priya",
+          "maru dianggep kaya sadulur",
+          "legawa ing batin"
+        ],
+        "academic_interpretation": [
+          "ngutamakake watak utama/kebenaran",
+          "prototipe sabar, lembut, pemaaf, setya"
+        ],
+        "source_refs": [
+          "Sinom 5–8",
+          "khusus kesetiaan: Sinom 6 baris 9",
+          "ikhlas/legawa: Sinom 7"
+        ],
+        "framing": "WULANG_PROTOTIPE"
+      },
+      {
+        "name": "Dewi Manuhara",
+        "pupuh": "Dhandhanggula",
+        "bait_range": "1–5",
+        "origin": "putri Begawan Manikara, Wukir Tirtakawama",
+        "physical_from_text": [
+          "warna pinunjul; mripat jait lan antêng",
+          "pasuryan luruh",
+          "kulit kuning wênês semu wilis",
+          "awak sarwa ramping",
+          "lambe abang; untu rapi/kuning ing pucuk miturut teks"
+        ],
+        "character_from_text": [
+          "tembung arum lan manis",
+          "bisa nuju ing karsane priya lan maru",
+          "susila anoraga",
+          "sepi ing piangkuh",
+          "karêm ing bangsa mastuti"
+        ],
+        "academic_interpretation": [
+          "ngutamakake rasa tresna/simpati",
+          "rendah hati, ora sombong, bisa ngemong sesambungan"
+        ],
+        "source_refs": [
+          "Dhandhanggula 1–5",
+          "nuju karsane priya lan maru: bait 5"
+        ],
+        "framing": "WULANG_PROTOTIPE"
+      },
+      {
+        "name": "Dewi Ulupi",
+        "pupuh": "Asmaradana",
+        "bait_range": "1–5",
+        "origin": "putri Begawan Kanwa, Wukir Yasarata",
+        "physical_from_text": [
+          "endah/rêspati",
+          "sorot mripat kaya lintang; teks nyebut 'biru'",
+          "awak semu abang",
+          "pasuryan mesem/guyon",
+          "dhadha amba lan payudara gêmuh"
+        ],
+        "character_from_text": [
+          "dhemês lan luwês",
+          "wicara kewês",
+          "tandang-tanduk rumêngkuh",
+          "siap ngladeni karepe priya, putra, lan cethi",
+          "ditresnani lan diajeni wong Madukara"
+        ],
+        "academic_interpretation": [
+          "ngutamakake ketenangan, luwes, lan ngati-ati ing wicara",
+          "prototipe alam pikiran/pangerten ing interpretasi budaya 2004"
+        ],
+        "source_refs": [
+          "Asmaradana 1–5",
+          "ngladeni karepe priya: bait 5 baris 1–2"
+        ],
+        "framing": "WULANG_PROTOTIPE"
+      },
+      {
+        "name": "Retna Gandawati",
+        "pupuh": "Mijil",
+        "bait_range": "1–6",
+        "origin": "putri Sri Harjunayana, nagari Sriwedari",
+        "physical_from_text": [
+          "dedeg ngrompyoh; sarira anglêntrih",
+          "kulit kuning wênês",
+          "pasemon wingit",
+          "jangga lumung",
+          "pundhak/bahu wijang",
+          "lakune alon lan luwes"
+        ],
+        "character_from_text": [
+          "antêng lan jatmika",
+          "wicara ruruh",
+          "wiweka lan titi",
+          "susileng tyas sumawiteng laki",
+          "wasis salir pakaryaning estri",
+          "ngajari para maru kawruh/ketrampilan sing wis disinaoni"
+        ],
+        "academic_interpretation": [
+          "ngutamakake wiweka — milih tumindak sing becik",
+          "trampil ngrumat awak lan omah; teliti"
+        ],
+        "source_refs": [
+          "Mijil 1–6",
+          "devosi marang laki: bait 5",
+          "wasis pakaryaning estri lan mulang maru: bait 6"
+        ],
+        "framing": "WULANG_PROTOTIPE"
+      },
+      {
+        "name": "Wara Srikandhi",
+        "pupuh": "Kinanthi",
+        "bait_range": "1–10 (11–13 panutup umum)",
+        "origin": "Cempala; putri Sri Mahaprabu Drupada",
+        "physical_from_text": [
+          "kulit jênar kaya kancana sinangling",
+          "pasuryan kaya sasongka",
+          "mripat galak nanging manis",
+          "dedeg rêspati"
+        ],
+        "character_from_text": [
+          "wicara gandhang, gandhes, lan cetha",
+          "yen diajak rembugan kakung, wangsulane patitis",
+          "seneng maca serat palupi/ngelmu",
+          "pantes lan trampil milih busana",
+          "gampang akrab karo para maru",
+          "bekti marang maratuwa, utamane Dewi Kunthi"
+        ],
+        "academic_interpretation": [
+          "ngutamakake ilmu",
+          "cerdas, cekatan, seneng maca, lan wicara cetha"
+        ],
+        "source_refs": [
+          "Kinanthi 1–10",
+          "wangsulan patitis: bait 4",
+          "maca serat palupi: bait 6",
+          "bekti marang maratuwa: bait 10"
+        ],
+        "framing": "WULANG_PROTOTIPE"
+      }
+    ]
+  },
+  "coverage_summary": {
+    "weton": {
+      "entries": 35,
+      "status": "SOURCE_VERIFIED"
+    },
+    "sarira": {
+      "entries": 18,
+      "status": "SOURCE_VERIFIED_ONLY"
+    },
+    "katuranggan_wanita": {
+      "entries": 27,
+      "status": "KUWAT_FAMILY_INCLUDING_DUPLICATE_CROSSREF"
+    },
+    "candrarini": {
+      "entries": 5,
+      "status": "WULANG_PROTOTIPE"
+    }
+  }
+}
